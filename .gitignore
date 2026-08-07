@@ -1,0 +1,10 @@
+# Python/runtime artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Temporary extraction files and local run logs
+tmp/
+
+# Source PDF is local-only unless redistribution rights are confirmed
+*.pdf
