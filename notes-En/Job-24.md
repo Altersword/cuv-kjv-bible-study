@@ -1,0 +1,44 @@
+#Job 24 · Intensive Reading Notes - Job’s confusion: Why does the Almighty not punish the wicked since He regularly punishes the wicked?
+- Date: 2026-08-02
+- Method: Intensive reading (KJV + Union Version + Vernacular)
+- Progress: 456 / 1188 (Job 24)
+
+## Paragraph structure
+1. Job's question: The wicked commit crimes but do not see judgment (24:1) - "Why, seeing times are not hidden from the Almighty, do they that know him not see his days?"
+2. The crime of evil people oppressing the poor (24:2-4) - "Some remove the landmarks; they violently take away flocks"; "they drive away the ass of the fatherless"; "the poor of the earth hide themselves together" (removing the boundaries of the land, robbing the flocks of livestock, pulling away the orphans' donkeys, causing the poor to stray from the right path).
+3. The plight of the poor (24:5-8) - "as wild asses in the desert"; "they gather the vintage of the wicked"; "embrace the rock for want of a shelter" (the poor are like wild asses foraging for food, harvesting the remaining crops and grapes of the wicked, naked and embracing the rock).
+4. Orphans and widows were robbed again (24:9-12) - "They plucked the fatherless from the breast, and took a pledge of the poor"; "Men groan from out of the city" (the city wailed, but God ignored the foolishness of the wicked).
+5. Children of darkness: murder, adultery and theft (24:13-17) - "They are of those that rebel against the light"; "the morning is to them even as the shadow of death" (Murderers strike at dawn, adulterers wait for dusk, and thieves dig in at night; the morning is to them the darkness of the shadow of death).
+6. The fate of the wicked and the sovereignty of God (24:18-25) - "Drought and heat consume the snow waters: so doth the grave those which have sinned"; "They are exalted for a little while, but are gone and brought low ... cut off as the tops of the ears of "Corn" (The wicked disappear like snow and water, and are broken like trees; although they are lifted up, they are cut down in a short time; Job ends with "Who can prove that I am a liar").
+
+## Key scripture comparison
+- 24:1 Why, seeing times are not hidden from the Almighty, do they that know him not see his days? Since the Almighty regularly punishes evil, why do they that know him not see his days?
+- 24:2-3 Some remove the landmarks; they violently take away flocks, and feed thereof. They drive away the ass of the fatherless, they take the widow's ox for a pledge. They took the orphan's donkey and took the widow's ox as a pledge.
+- 24:4 They turn the needy out of the way: the poor of the earth hide themselves together.
+- 24:9 They pluck the fatherless from the breast, and take a pledge of the poor.
+- 24:17 For the morning is to them even as the shadow of death: if one know them, they are in the terrors of the shadow of death.
+- 24:22-23 He draweth also the mighty with his power: he riseth up, and no man is sure of life. Though it be given him to be in safety, whereon he resteth; yet his eyes are upon their ways. God gave them stability and they had something to rely on; God's eyes were on their paths.
+- 24:24 They are exalted for a little while, but are gone and brought low; they are taken out of the way as all other, and cut off as the tops of the ears of corn.
+- 24:25 And if it be not so now, who will make me a liar, and make my speech nothing worth? If not, who can prove that I am a liar, and make my speech nothing worth?
+
+## Core understanding (in vernacular)
+- **The Almighty punishes evil on a regular basis, so why does he not punish the wicked (24:1)**: Job admitted that God has "times" (i.e. times of judgment), but was confused as to why the wicked "did not see their own days" - the day of judgment was delayed, and the wicked lived in peace. This is not to deny that God will punish evil, but to ask "Why not punish yet?" ⚠️ Note that the KJV says "do they that know him not see his days" - it means "those who do not know God" cannot see the day of judgment, not that God does not know them.
+- **The crimes of the wicked oppressing the poor (24:2-4, 24:9)**: moving the boundaries of the land, snatching the livestock, taking away the donkeys of orphans, taking the cattle of widows and the clothes of the poor as pledges, and even "plucked the fatherless from the breast" (They plucked the fatherless from the breast). Job is not talking about abstract principles, but describing the evil scene in the world. ⚠️ Job is describing universal evil, not accusing himself of guilt - this is consistent with his insistence on his innocence.
+- **The poor are forced into desperate situations and still struggle to survive (24:5-8)**: The poor are "as wild asses in the desert", diligently looking for food, harvesting the crops of the wicked's fields and picking the remaining grapes of the wicked; they are naked all night long because they have no place to hide, "embrace the rock for want of a shelter". 🌍 The ancient law did not allow "harvesting all the corners of the field" and leaving the leftovers to the poor (Leviticus 19:9-10) - in Job's writing, even the "leftover grapes" had to rely on the "leftovers" of the wicked, which shows how far justice has been distorted.
+- **The wicked hate the light, like the children of darkness (24:13-17)**: Murderers rise up at dawn to kill the poor, adulterers wait for dusk and say, "No eyes will see me," and thieves dig in at night; to them "the morning is to them even as the shadow of death." 🎯 Typical of Christ/New Testament connection: John 3:19-20 says, "Light has come into the world, and people loved darkness instead of light because their deeds were evil." Job described evil people as those who escape the light as early as the Old Testament.
+- **The fate of the wicked: so doth the grave those which have sinned" (Drought and heat consume the snow waters: so doth the grave those which have sinned); the unrighteous "will be broken like a tree" and will no longer be remembered. Job’s belief: No matter how tyrannical the wicked are, they cannot escape the dual endings of hell and oblivion.
+- **They were exalted for a little while (24:22-24)**: God uses power to preserve the powerful, and God makes them stable and dependent, but "yet his eyes are upon their ways" - the wicked are not out of God's eyes; they are "exalted for a little while" (exalted for a little while), and are eventually pressed down, like the ears of the corn that are cut off. 🌍 Parable of the harvest: The farmer cuts the crops, which is the end. The prosperity of the wicked is just the seedlings, and after a while, the harvest is over. 🎯 Echoes Psalm 37:35-36: "I have seen the power of the wicked... Someone passed by, and, behold, he was no more."
+- **Job ends with a challenge (24:25)**: "Who will make me a liar, and make my speech nothing worth?" (Who will make me a liar, and make my speech nothing worth?) - Job testified for his observations and innocence, leaving a footnote for the third round of arguments with his friends.
+
+## Literary Response
+- The image of "wild ass" in 24:5 echoes 6:5 "How can a wild ass bray if it has grass?" - The wild ass is originally free, but the poor are forced to look like wild beasts foraging for food.
+- 24:8 "Embracing the rock" contrasts with the image of the "rock" as a hiding place and a solid foundation in the book of Job (24:23 God makes the wicked "secure" is also ironic): the only cover for the poor is the cold rock.
+- 24:12 "The wounded cry out, but God pays no heed to the folly of the wicked." Continuation of 9:23-24, 21:7 Job's repeated wailing - God seems to pay no heed to the wicked.
+- 24:17 "Shadow of death" is the core image of the Book of Job. It appears about 18 times in the book (10:21-22, 16:16, 38:17, etc.). This chapter uses it as the fear of the light for the wicked.
+- 24:24 "Like the ears of corn, they will reap" is in tune with Psalm 37:2, 90:5-6, and James 1:11 (the grass will wither) - Human prosperity is like grass and flowers, but fleeting.
+
+## Problem record
+- [ ] 24:1 "times are not hidden from the Almighty": If God judges "regularly", why is the day of judgment invisible to the wicked? Is Job questioning God's justice, or is he questioning his own understanding of God's will?
+- [ ] 24:18-20 The tone suddenly changes from "describing the current situation of the wicked" to "declaring that the wicked will perish", which is obviously contrary to Chapter 21 "The wicked enjoy the blessings" - is this Job's true belief, or is it an ironic lament?
+- [ ] 24:22-23 "God preserves the powerful by his power": Is Job saying that God supports the wicked and confuses the righteous even more, or is he acknowledging the full power of God (God can preserve or suppress)?
+- [ ] 24:25 Job ends with "Who can prove that I am a liar?" How does it connect and interact with the very short response of Bildad (Chapter 25) and the final speech of Zophar (Chapter 27)?

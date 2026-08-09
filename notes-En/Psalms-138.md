@@ -1,0 +1,34 @@
+# Psalm 138 · Selected Topic Notes · Psalm of David - I will praise you with all my heart and sing your praises before the gods
+- Date: 2026-08-05
+- Method: Topic selection (KJV + Union Version + Vernacular)
+- Progress: 612 / 1188 (Psalm 138)
+
+## Paragraph structure
+1. **Declaration of thanks (138:1–3)**——“I will praise thee with my whole heart: before the gods will I sing praise unto thee” (I will worship toward thy holy temple, and praise thy name for thy lovingkindness and for thy truth: for thou hast magnified thy word above all thy name" (I will bow down to your temple, praising your name for your love and truth; for you have magnified your word above your promise (or your reputation beyond your name)); "In the day when I cried thou answeredst me, and strengthenedst me with strength in my soul" (in the day when I cried, you answered me, encouraged me, and gave me strength in my soul).
+2. **All the kings of the earth shall praise thee, O LORD, when they hear the words of thy mouth" (Yea, they shall sing in the ways of the LORD: for great is the glory of the LORD" (They will sing praises to the deeds of the LORD, for the LORD is great in glory); "Though the LORD be high, yet hath he respect unto the lowly: but the proud he knoweth afar off" (Though the LORD is high, yet he respects the lowly; but he recognizes the proud from afar).
+3. **Confidence in trouble (138:7–8)**——“Though I walk in the midst of trouble, thou wilt revive me: thou shalt stretch forth thine hand against the wrath of mine enemies, and thy right hand shall save me”; “The LORD will perfect that which concerneth me: thy mercy, O LORD, endure for ever: forsake not the works of thine own hands."
+
+## Key scripture comparison
+- 138:1–2 I will praise thee with my whole heart: before the gods will I sing praise unto thee. I will worship toward thy holy temple… for thou hast magnified thy word above all thy name. I will bow down to your temple...for you have magnified your word above your promise.
+- 138:6 Though the LORD be high, yet hath he respect unto the lowly: but the proud he knoweth afar off.
+- 138:8 The LORD will perfect that which concerneth me: thy mercy, O LORD, endureth for ever: forsake not the works of thine own hands.
+
+## Core understanding (in vernacular)
+- **"I will give thanks to you with all my heart, and I will sing praises to you in the presence of the gods" (138:1)**:⭐ The opening chapter of Book 5 of David (138-145): Declaration of thanksgiving (link back to Psalm 9:1 I will give thanks to the Lord with all my heart). 🎯 "before the gods" (before the gods): Proclaiming the one and only Jehovah before foreign gods/kings/powers (return to Psalm 96:4-5, Jehovah is above all gods); "whole heart" (whole heart): the completeness of thanksgiving.
+- **"I will bow down to your temple" (138:2)**: the worship posture of pilgrimage (return to Psalm 5:7 I will bow down to your temple in reverence for you, 28:2 I will lift up my hands to your sanctuary); "Praise your name for your love and truth": the name of hesed+emeth (return to Psalm 89 lovingkindness and faithfulness). ⭐ "thou hast magnified thy word above all thy name": ⚠️ The small print of the Union Version is "beyond thy name" - God's word (the fulfillment of promises) is greater than God's reputation (what men say): God has done more than what men have promised/told (link back to Ephesians 3:20, more than you ask or think).
+- **"You answered me, and strengthened me with strength in my soul" (138:3)**: "thou answeredst me, and strengthenedst me with strength in my soul" - The call was answered + I received power in my heart (return to link Psalm 28:7 I trust in him, and I am helped, Philippians 4:13 I can do all things).
+- **"All the kings of the earth will give thanks to you" (138:4–5)**: The universal nature of thanksgiving: all kings will give thanks when they hear the word of God (return to Psalm 68:32 All the nations of the world, 72:11 All kings will bow down to Him, Isaiah 49:7 When kings see it, they will stand up);🎯 “They will sing praises to the works of the LORD, for the LORD is great”: the nations join in the praise (return to link 67:3-4 All nations praise you).
+- **"Though the LORD be high, yet hath he respect unto the lowly: but the proud he knoweth afar off" - **"Though the LORD be high, yet hath he respect unto the lowly: but the proud he knoweth afar off" - Supreme condescension: God looks after the lowly, and is far from the proud (Return to link Psalm 113:5-6 Look humbly, Proverbs 3:34 He ridicules the scoffers (James 4:6 God resists the proud but gives grace to the humble). 🎯 The theological pivot of the whole poem: the coexistence of high (transcendence) and low (condescension).
+- **"Though I walk in the midst of trouble, thou wilt revive me" (138:7)**: "Though I walk in the midst of trouble, thou wilt revive me" (return to link Psalm 23:4, walk through the valley of the shadow of death, 71:20 and rescue me from the depths of the earth);
+- **"The Lord will perfect that which concerns me" (138:8)**:⭐ "The LORD will perfect that which concernseth me" - the assurance of perfection (link back to Psalm 57:2 God will perfect that which concerns me, Philippians 1:6 He who has begun a good work will complete it). 🎯 "Please do not forsake the work of your hands": "works of thine own hands" - we are made by God's hands (link back to Psalm 139:14, fearfully and wonderfully made, Ephesians 2:10, we are his workmanship); ⚠️ Basis for supplication: God will not discard his own works (link back to Philippians 1:6, perfected until the day of Jesus Christ). It ends with "Your lovingkindness endures forever" (echoing the chorus of 136).
+
+## Literary Response
+- "I will praise thee with my whole heart" (I will praise thee with my whole heart) is a classic of "praise with all my heart" (Psalm 9:1), cited in traditional hymns and prayers.
+- "thou hast magnified thy word above all thy name" (You have magnified your word above all thy name) is the theological expression of "word transcends fame", quoted by Holy Word Theology.
+- "Though the LORD be high, yet hath he respect unto the lowly" (Though the LORD be high, yet hath he respect unto the lowly) is a classic of "supreme condescension" (Psalm 113; James 4:6), cited in theology of humility.
+- "The LORD will perfect that which concerneth me" (The LORD will perfect that which concerns me) becomes the motto "It is God" (Psalm 57:2; Phil 1:6), a comforting literary reference.
+
+## Problem record
+- [ ] "So that your word may be greater than what you promised" (138:2): What God has done exceeds what men say - Promise fulfillment theory?
+- [ ] "Singing praises before the gods" (138:1) and "one God": declaration of foreign gods/regimes?
+- [ ] "Perform what is mine" (138:8) vs. "Forsake the work of your hands": God's faithfulness and our durability (Philippians 1:6)?

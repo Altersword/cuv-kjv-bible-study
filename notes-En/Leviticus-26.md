@@ -1,0 +1,51 @@
+# Leviticus 26 · Blessings and Curses—The Fulfillment of the Covenant and the Hope of Repentance
+
+- Date: 2026-08-02
+- Method: Intensive reading (KJV + Union Version + Vernacular)
+- Progress: 116 / 1188 (Leviticus 26)
+
+## Paragraph structure
+
+1. **Premise of worship (26:1-2)**: Do not make empty gods, do not erect graven images or pillars, keep the Sabbath, and respect the sanctuary - "I am the LORD your God" (26:1, 2). The entire chapter begins with the announcement of God’s identity.
+2. **Blessings of obedience (26:3-13)**: If you obey the statutes and commandments, it will rain in due season, the land will produce its crops, you will enjoy peace, and you will pursue your enemies - "If ye walk in my statutes... Then I will give you rain in due season" (26:3-4); "I will have respect unto you, and make you fruitful" (26:9); "And I will set my tabernacle among you... And I will walk among you" (26:11-12). God’s presence is the height of blessing.
+3. **Rebellion Warning (1): Progressive Judgment (26:14-26)**: First there will be panic, consumption, and defeat, then the sky will be made like iron, and the earth will be like bronze, and then the beasts of the field will be sent, and then the sword and the plague will come - "I will punish you seven times more for your sins" (26:18); "your heaven as iron, and your earth as brass" (26:19); "I will also send wild beasts among you" (26:22).
+4. **Warning of Disobedience (2): Final Judgment and Captivity (26:27-39)**: Eat the flesh of children, destroy high places and sanctuaries, cities become desolate, people are scattered among the nations, and the land becomes desolate - "I will scatter you among the heathen, and will draw out a sword after you" (26:33); "Then shall the land enjoy her sabbaths" (26:34).
+5. **Hope of repentance and return (26:40-45)**: If the people confess their sins and have humble uncircumcised hearts, God will remember the covenant with their ancestors and will not completely destroy them - "If they shall confess their iniquity... their uncircumcised hearts humble bed" (26:40-41); "Then will I remember my covenant with Jacob... and I will remember the land"(26:42);"I will not cast them away, neither will I abhor them, to destroy them utterly"(26:44).
+6. **Conclusion (26:46)**: These laws, ordinances, and laws were established by the Lord and the Israelites through Moses on Mount Sinai - "which the LORD made between him and the children of Israel in mount Sinai by the hand of Moses" (26:46).
+
+## Key scripture comparison
+
+- **26:3** "If ye walk in my statutes, and keep my commandments, and do them;" Union Version: If you walk in my statutes, and keep my commandments, and do them; The key to blessings and curses in the entire chapter lies in the word "if" - the covenant is conditional.
+- **26:9** "For I will have respect unto you, and make you fruitful, and multiply you, and establish my covenant with you." Union Version: I will have respect unto you, and make you fruitful, and multiply you, and establish my covenant with you. A direct echo of the Genesis promise of fruitfulness and multiplication.
+- **26:12** "And I will walk among you, and will be your God, and ye shall be my people." Union Version: I will walk among you, and I will be your God, and you shall be my people. The central sentence of the covenant.
+- **26:13** "I am the LORD your God, which brought you forth out of the land of Egypt... and I have broken the bands of your yoke, and made you go upright." Union Version: I am the LORD your God, which brought you forth out of the land of Egypt... and I have broken the bands of your yoke, and made you go upright. Redemptive grace is the presupposition of the commandments.
+- **26:34** "Then shall the land enjoy her sabbaths, as long as it lieth desolate, and ye be in your enemies' land; even then shall the land rest, and enjoy her sabbaths." Union Version: While you dwell in the land of your enemies, and your land is desolate, you shall enjoy your sabbaths. The Sabbath of the Land echoes the Sabbatical Year in Chapter 25.
+- **26:44** "And yet for all that, when they be in the land of their enemies, I will not cast them away, neither will I abhor them, to destroy them utterly, and to break my covenant with them: for I am the LORD their God."
+- **26:45** "But I will for their sakes remember the covenant of their ancestors, whom I brought forth out of the land of Egypt in the sight of the heathen, that I might be their God: I am the LORD." Union Version: But I will for their sakes remember the covenant of their ancestors, whom I brought forth out of the land of Egypt in the sight of the heathen, that I might be their God: I am the LORD. I am Jehovah.
+- **26:46** "These are the statutes and judgments and laws, which the LORD made between him and the children of Israel in mount Sinai by the hand of Moses." Union Version: These are the statutes and judgments and laws, which the LORD made between him and the children of Israel in mount Sinai by the hand of Moses.
+
+## Core understanding (in vernacular)
+
+- **The key to blessing is "obeying" (26:3-5)**: KJV says "If ye walk in my statutes" - not just once in a while, but "walking" in God's statutes as a way of life. God responds not to religious rituals but to daily obedience: rains on time, harvests, peace. 🎯 In the New Testament, Christ fulfilled the law for us (Matthew 5:17), but "obeying" is still the natural fruit of loving God and loving others. ⚠️ This is not justification by works, but the promise of blessing for obedience in the covenant.
+- **I will walk among you (26:12, quoted from 2 Corinthians 6:16)**: KJV "I will walk among you, and will be your God, and ye shall be my people." God will not just watch from a distance, He will live among the people and be their God Himself. Paul quoted this verse ("I will dwell among them and walk among them") in 2 Corinthians 6:16, indicating that God still lives among His people through the Holy Spirit in the New Testament era. 🎯 The ultimate fulfillment is in Revelation 21:3, "They will be his people, and God himself will be with them."
+- **Redemption out of Egypt and multiply you (26:9, 13)**: KJV "make you fruitful, and multiply you" echoes Genesis 1:28 and Genesis 17; and "I am the LORD your God, which brought you forth out of the land of Egypt" indicates that the commandment is established after redemption-God first becomes God, and then humans become people. 🎯 Typifies the gospel bearing fruit among all nations (Matthew 28:19).
+- **"seven times more" and "walk contrary unto me" (26:18, 21, 24, 28)**:KJV "I will punish you seven times more for your sins" and "walk contrary unto me" occur repeatedly. The literal translation of the Hebrew word "walk against me" is "walk against me", which is exactly the opposite of "walk in my statutes" in 26:3 - whichever way a person walks, he will receive the result. ⚠️ This allows us to see that judgment is not God’s cruelty, but a “tit for tat” type of covenant justice.
+- **The land enjoys sabbaths and captivity (26:33-35)**: KJV "Then shall the land enjoy her sabbaths" - When the land is desolate, there will still be a "make-up" sabbath year. Although the earth is unconscious, God counts it as a party to the covenant. ⚠️ This is the key to Judah’s subsequent seventy-year captivity (see 2 Chronicles 36:21: the fulfillment of “the earth enjoys rest”).
+- **The hope of captivity and return (26:40-45, continuation of Deuteronomy 30, Jeremiah 31)**: KJV "If they shall confess their iniquity... then will I remember my covenant" - The key to return is repentance: confession of sin and humility of the uncircumcised heart. But please note that making peace is not about people doing something right first, but God "remembering" the covenants He made with Abraham, Isaac, and Jacob (26:42). 🎯 The repentance and return in Deuteronomy 30:2-3 and the new covenant in Jeremiah 31:31-33 ("I will be their God") all take root from this chapter; God will not abandon His covenant because of man's disobedience.
+- **Conclusion: The covenant was established on Mount Sinai (26:46)**: KJV "which the LORD made between him and the children of Israel in mount Sinai by the hand of Moses." The entire book of Leviticus ends with the "Covenant on Mount Sinai", indicating that all the previous laws and regulations are the specific provisions of this covenant. 🎯 The New Testament (Jeremiah 31:31-33) contrasts with this Old Testament; Hebrews calls Christ "the mediator of a better covenant" (Hebrews 8:6).
+
+## Literary Response
+
+- The blessings and curses in Deuteronomy 28 are an expanded version of Leviticus 26 - Moses re-proclaimed the same covenant principles to the second generation of people in the plains of Moab.
+- 2 Corinthians 6:16 directly quotes "I will live among them and walk among them" and applies Leviticus 26:12 to the New Testament church.
+- Jeremiah 31:31-33 The promise of the New Testament is that the law is written on the heart, "I will be their God, and they shall be My people", which is consistent with 26:12.
+- The long confessional prayer in Nehemiah 9 almost follows the pattern of 26:40-45: confessing the sins of the ancestors and calling on God to remember His covenant.
+- Revelation 21:3 "He will live with you, and they will be his people", which is the ultimate fulfillment of "I will walk among you".
+
+## Problem record
+
+- [ ] Does 26:29 "You shall eat the flesh of your sons and you shall eat the flesh of your daughters" fulfilled in 2 Kings 6:28-29 during the siege of Samaria? Is there a broader fulfillment of this type of prophecy?
+- [ ] Is there any numerical connection between the recurring "seven times" punishment in 26:18, 21, 24, 28 and the "seventy weeks" in Daniel 9:24?
+- [ ] How does 26:41 "humility of the uncircumcised heart" echo with Deuteronomy 30:6 "circumcision of the heart" and Romans 2:29 "circumcision of the heart"?
+- [ ] 26:42 What is the correspondence between remembering the covenant of "Abraham, Isaac, and Jacob" and Exodus 2:24 "God remembering the covenant he made with Abraham, Isaac, and Jacob"?
+- [ ] 26:46 says that the covenant was made "at Mount Sinai", and Deuteronomy 29:1 also says that the covenant was made "in the land of Moab" - how does this verse differ from the covenant at Sinai?

@@ -1,0 +1,37 @@
+# Psalm 96 · Selected Topic Notes · Sing a New Song—Sing a new song to the LORD, and all the earth will sing to the LORD
+- Date: 2026-08-05
+- Method: Topic selection (KJV + Union Version + Vernacular)
+- Progress: 570 / 1188 (Psalm 96)
+
+## Paragraph structure
+1. **The call to sing a new song (96:1–6)** - "O sing unto the LORD a new song: sing unto the LORD, all the earth" (Sing unto the LORD, bless his name; shew forth his salvation from day to day); "Declare his glory among the heathen, his wonders among all people"; "For the LORD is great, and greatly to be praised: he is to be feared above all gods"; "For all the gods of the nations are idols: but the LORD made the heavens" (all foreign gods are nothing, but the Lord created the heavens); "Honour and majesty are before him: strength and beauty are in his sanctuary" (Honour and majesty are before him, power and beauty are in his sanctuary).
+2. **Give unto the LORD, O ye kindreds of the people, give unto the LORD glory and strength" (O ye kindreds of the people, give unto the LORD glory and strength"; "Give unto the LORD the glory due unto his name: bring an offering, and come into his "O worship the LORD in the beauty of holiness: fear before him, all the earth" (Say among the heathen that the LORD reigneth: the world also shall be established that it shall not be moved: he shall judge the people "righteously" (people among the nations should say: "The Lord is king, and the world will be steadfast and unshakable, and he will judge all peoples justly").
+3. **Let the heavens rejoice, and let the earth be glad; let the sea roar, and the fulness thereof" (Let the heavens rejoice, and let the earth be glad; let the sea roar, and the fulness thereof"; "Let the field be joyful, and all that is therein: then shall all the trees of the wood "Before the LORD: for he cometh, for he cometh to judge the earth: he shall judge the world with righteousness, and the people with his truth."
+
+## Key scripture comparison
+- 96:1–3 O sing unto the LORD a new song: sing unto the LORD, all the earth. Sing to the LORD, bless his name, and proclaim his salvation day by day. Declare his glory among the nations, his wonders among the peoples.
+- 96:9 O worship the LORD in the beauty of holiness: fear before him, all the earth.
+- 96:13 Before the LORD: for he cometh, for he cometh to judge the earth: he shall judge the world with righteousness, and the people with his truth.
+
+## Core understanding (in vernacular)
+- **"Sing a new song" (96:1)**: "O sing unto the LORD a new song"——"New song": a song that is sung because of God's new deeds (return to Psalm 33:3 Sing a new song to Him, Psalm 40:3 He has put a new song in my mouth, Revelation 5:9 Sing a new song). 🌍 Historical background: This article is almost the same as 1 Chronicles 16:23-33 (David’s Psalm when the Ark of the Covenant entered Jerusalem, 1 Chronicles 16:7-36). 🎯 "Sing to the Lord, all the earth": The scope of the call is the whole world - from Zion to the nations.
+- **"Declare his glory among the heathen" (96:3)**: "Declare his glory among the heathen" - preach to the Gentiles. 🌍Return to the link Isaiah 12:4 Describe his deeds among the nations, Psalm 105:1 Proclaim his deeds among all peoples;🎯 This psalm is a "missionary psalm": worship and testimony are one - praising God's name is connected with preaching salvation every day (v2).
+- **"The gods of the foreign nations are nothing" (96:5)**: "all the gods of the nations are idols: but the LORD made the heavens" - the nothingness of idols vs. the Creator. 🌍 Back to link Isaiah 40:17 All nations are as nothing before him, Psalm 115:4-8 Idols are the work of human hands; 🎯 idols = vanity (idols/elilim, literally "nothing"); only the Lord "created the heavens" - creation is the evidence of the only God.
+- **"Honour and majesty are before him" (96:6)**: "Honour and majesty are before him: strength and beauty are in his sanctuary" - the king's court: honor, majesty, power, beauty. 🌍 Back to link Psalm 104:1 You clothe yourself with honor and majesty, Psalm 29 Beauty.
+- **"bring an offering, and come into his courts" (96:8)**: "bring an offering, and come into his courts"——bring an offering into: worship includes offering. 🌍Return to Exodus 23:19 first fruits, Mal 3:10 tithe brought into the storehouse; the substance of worship in the Old Testament: thanksgiving is expressed in sacrifices.
+- **"Worship the Lord in the adornment of holiness" (96:9)**:⭐ "O worship the LORD in the beauty of holiness"——beauty of holiness: the adornment of holiness/the beauty of holiness. 🌍Return to 1 Chronicles 16:29 Worship the Lord with the adornment of holiness, Psalm 29:2;🎯 The adornment of worship is "holiness" - not gorgeous clothing, but a sanctified life. ⚠️ "The whole earth will shake before him": fear and joy coexist.
+- **"Say among the heathen that the LORD reigneth" (96:10)**: "Say among the heathen that the LORD reigneth" - the declaration of kingship spread to the nations. 🌍 Back to link Psalm 93:1 The Lord reigns (Tronship Psalm Group), Psalm 97:1; "The world will be established; it will not be shaken": The king's rule makes the world stable; "He will judge the people with justice": Judgment is the function of royal power.
+- **"Let the heavens rejoice, let the earth rejoice, let the seas roar" (96:11–12)**: Worship of creation: heaven, earth, seas, fields, and trees shout for joy. 🌍 Back to link Psalm 98:7-8 Let the sea and its fullness surge, Isaiah 55:12 and the trees of the field clap their hands; ⏩ The joy of creation is the response of "the Lord reigns" (Romans 8:19-22 Creation awaits redemption).
+- **"For he cometh, for he cometh to judge the earth" (96:13)**:⭐ "for he cometh, for he cometh to judge the earth" - "for he cometh" repeated twice: the coming (advent/return) of the Lord. 🎯 Back to link Revelation 19:11-16 The King of kings comes back to judge on a white horse, Psalm 98:9 He comes to judge the whole earth; 🎯 The scale of judgment: righteousness + truth - the king judges all people with righteousness and truth. ⚠️ For the righteous it is joy (v11 heaven rejoices), but for the unjust it is the shaking of mountains (v9) - the coming of judgment is double-edged.
+
+## Literary Response
+- "O sing unto the LORD a new song" is a model of "new song" theology, and the hymn tradition is in line with Revelation 5:9.
+- "the beauty of holiness" became the term for "the beauty of holiness" and was used by Puritan worship theology and hymns.
+- "Say among the heathen that the LORD reigneth" (Say among the heathen that the LORD reigneth) is a unified declaration of "mission and kingship".
+- "for he cometh, for he cometh to judge the earth" (because he has come, he has come to judge the earth) is the Old Testament forerunner of "the coming judgment" and is quoted in the Advent liturgy.
+
+## Problem record
+- [ ] The relationship between this article and 1 Chronicles 16:23-33: How does the historical background of the Ark of the Covenant entering Jerusalem (David) coexist with the end-of-life perspective?
+- [ ] The semantics of "new song": new creation? New experience? Or the "new song" of Revelation (Revelation 5:9 14:3)?
+- [ ] "Worship with the decoration of holiness" and today's "worship form": How to practice holiness as the "decoration" of worship?
+- [ ] "He" who "comes to judge all the earth" and the return of Christ: What is the relationship between the coming of Jehovah and the return of Christ in the Old Testament (Revelation 19)?

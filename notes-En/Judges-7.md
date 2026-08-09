@@ -1,0 +1,38 @@
+#Judges 7 · Intensive Reading Notes (Gideon’s Three Hundred Men—The Sword of the Lord and Gideon)
+- Date: 2026-08-02
+- Method: Intensive reading (KJV + Union Version + Vernacular)
+- Progress: 218 / 1188 (Judges 7)
+
+## Paragraph structure
+1. The first screening: the fearful return (7:1–3): "And the LORD said unto Gideon, The people that are with thee are too many for me to give the Midianites into their hands, lest Israel vaunt themselves against me, saying, Mine own hand hath saved me… Whosoever is fearful and afraid, let him return… And there returned of the people twenty and two thousand; and there remained ten thousand" (7:2–3)——"There are too many people with you...lest the Israelites boast against me and say, My own hand has saved me"; thirty-two thousand → ten thousand
+2. The second sifting: licking water with hands (7:4–8): "…bring them down unto the water, and I will try them for thee there… Every one that lappeth of the water with his tongue, as a dog lappeth, he shalt thou set by himself… And the number of them that lapped… was three hundred men… And the LORD said unto Gideon, By the three hundred men that lapped will I save you..." (7:4–7) - thirty-two thousand → three hundred people; "I will use these three hundred people who lick the water to save you"
+3. The testimony of dreams (7:9–15): "…And the LORD said unto Gideon… Go down unto the host… thou shalt hear what they say… And when Gideon was come, behold, there was a man that told a dream unto his fellow… a cake of barley bread tumbled into the host of Midian… And when Gideon heard the telling of the dream… he worshiped…”(7:9–15)—Midian’s dream: barley loaves rolled into the Midianite camp
+4. Trumpets, broken pitchers, and torches (7:16–22): "And he divided the three hundred men into three companies… empty pitchers, and lamps within the pitchers… And he said unto them, Look on me… When I blow with a trumpet… then blow ye the trumpets also… and cry, The sword of the LORD, and of Gideon… And the three companies blew the trumpets, and brake the pitchers… and they cried, The sword of the LORD, and of Gideon… And the LORD set every man's sword against his fellow, even throughout all the host…" (7:16–22) - "The sword of the LORD and of Gideon"; the LORD set every man's sword against his fellow, even throughout all the host…" (7:16–22)
+5. Chasing and annihilating the two kings (7:23–25): "…and they took two princes of the Midianites, Oreb and Zeeb…" (7:25) - Oreb and Zeeb were captured
+
+## Key scripture comparison
+- 7:2 KJV: "And the LORD said unto Gideon, The people that are with thee are too many for me to give the Midianites into their hands, lest Israel vaunt themselves against me, saying, Mine own hand hath saved me."
+- 7:7 KJV: "And the LORD said unto Gideon, By the three hundred men that lapped will I save you, and deliver the Midianites into thine hand..." KJV: "And the LORD said unto Gideon, By the three hundred men that lapped will I save you, and deliver the Midianites into thine hand..." KJV:
+- 7:13 KJV: "...behold, a man told a dream unto his fellow... a cake of barley bread tumbled into the host of Midian, and came unto a tent, and smote it that it fell..." KJV:...behold, a man told a dream unto his fellow...a cake of barley bread tumbled into the host of Midian, and came unto a tent, and smote it that it fell..." KJV:...behold, a man told a dream unto his fellow...a cake of barley bread tumbled into the host of Midian, and came unto a tent, and smote it that it fell..." KJV: "...behold, a man told a dream unto his fellows...a barley bread tumbled into the host of Midian, and came unto a tent, and smote it that it fell..." In a dream a barley loaf rolled into the camp of Midian, and came to the tent, and knocked it down, and it fell over.
+- 7:20 KJV: "And the three companies blew the trumpets, and brake the pitchers, and held the lamps in their left hands... and they cried, The sword of the LORD, and of Gideon." KJV: And the three companies blew the trumpets, and brake the pitchers, and held the lamps in their left hands, and cried, The sword of the LORD, and of Gideon.
+- 7:22 KJV: "...and the LORD set every man's sword against his fellow, even throughout all the host..." Union Version:...and the LORD set every man's sword against his fellow, even throughout all the host..." Union Version:...and the LORD set every man's sword against his fellow, even throughout all the host..."
+
+## Core understanding (in vernacular)
+- **It was my own hands that saved me (7:2)**: The reason why God reduces the number of people is straightforward and profound - "Lest the Israelites boast against me, saying, My own hands have saved me"; 🎯 God refuses to let people share his glory (Isaiah 42:8 "I will not give my glory to false gods"); 1 Corinthians 1:29 "so that no flesh can boast in the presence of God"; the fewer the people, the greater the glory of God.
+- **Three Hundred (7:4–8)**: from thirty-two thousand to three hundred - the basis for screening is the "posture of licking water" (the alert minority vs the majority who kneel down to drink water); 🎯 God uses "few but alert" vessels; Luke 12:32 "Do not be afraid, little flock, for your Father is pleased to give you the kingdom"; God does not rely on quantity, but on selection.
+- **The dream of barley loaves (7:13–15)**: The Midianites dreamed that "a barley loaf rolled into the Midianite camp" and knocked down the tent - barley loaves are food for the poor and a symbol of Israel;🎯 God used "the dream of his enemy" to strengthen Gideon's faith; Gideon heard and worshiped (7:15); Psalm 33:10-11 "The Lord brings to nothing the plans of the nations"; confirmation of faith is often found in places we least expect.
+- **The sword of the Lord and Gideon (7:20)**: trumpets, broken bottles, torches - a "surprise attack" of three hundred men; 🎯 The bottle is broken and the torch appears: where a man is broken, the light is revealed (2 Corinthians 4:7 "We have this treasure in earthen vessels"); the slogan "The sword of the Lord and of Gideon": the vessel is parallel to God, but the protagonist is the Lord; Judges 7:22 "The Lord caused the whole camp to kill each other with the sword" - the real victory is that God causes the enemies to kill each other.
+- **Gideon's Worship (7:15)**: Gideon "heard the dream and its interpretation, and worshiped God"——🎯 From the "wool for sealing" in chapter 6 to "worship" in chapter 7: Faith has grown; Proverbs 3:5–6; prayer and worship are preparations for battle.
+- **God caused the enemies to kill each other (7:22)**: The Midianites killed each other with swords——🎯 This is a typical way of God’s judgment (2 Chronicles 20:23, the Moabites killed each other); God does not need human swords, and human swords are often used by God to defeat his enemies.
+
+## Literary Response
+- 'The sword of the LORD, and of Gideon' became one of the most famous battle cries in the English language
+- The dream of "barley cakes rolling into the camp" became a classic of "ominous omen" in literature
+- The tactic of hiding torches in empty bottles has become a prototype of "surprise" war literature
+- 'Mine own hand hath saved me' (It was my own hand that saved me) became a classic phrase for "bragging" and was rejected by God.
+
+## Problem record
+- [ ] The symbolic meaning of the screening of three hundred people (licking water) and the "alert minority"
+- [ ] Comparison of "the sword of the Lord and of Gideon" with the earthen vessels in 2 Corinthians 4:7
+- [ ] Gideon’s faith growth trajectory from asking for wool (6) to worshiping (7:15)
+- [ ] Mention of Oreb, Zeeb (7:25) and Psalm 83:11

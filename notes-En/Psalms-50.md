@@ -1,0 +1,38 @@
+# Psalm 50 · Topic Selected Notes · Asaph's Psalm - The livestock of a thousand mountains are mine too; offer sacrifices of thanksgiving to God
+- Date: 2026-08-05
+- Method: Topic selection (KJV + Union Version + Vernacular)
+- Progress: 524 / 1188 (Psalm 50)
+
+## Paragraph structure
+1. **God comes to judge (50:1–6)** - "The mighty God, even the LORD, hath spoken" (The mighty God Jehovah has spoken to call the world); God has shined from Zion in the United States; our God will come and will not be silent, with consuming fire before his face; He calls heaven and earth to judge his people; "Gather my saints together unto me; those that have made a covenant with me by sacrifice" (gather my saints, those who have made a covenant with me through sacrifices); the heavens will declare his righteousness.
+2. **Instructions to worshippers (50:7–15)**——“Hear, O my people, and I will speak” (O my people, you shall listen to my voice); I will not blame you for your sacrifice; “For every beast of the forest is mine, and the cattle upon a thousand "Offer unto God thanksgiving; and pay thy vows unto the most High" (Offer unto God thanksgiving; and pay thy vows unto the most High); call upon me in the day of trouble, and I will deliver you, and you shall glorify me.
+3. **Rebuke to the wicked (50:16–21)**——“But unto the wicked God saith, What hast thou to do to declare my statutes?" (But God says to the wicked, "How dare you preach my statutes and speak of my covenant with your mouth?") You hate discipline and have cast my words behind your back. When you see a thief, you are willing to be his companion and partake of adulterers. Your mouth lets you speak evil and your tongue spins deceit. You sit and speak evil against your brother. "thou thoughtest that I was altogether such an one as thyself" (you think I am just like you); in fact, I want to rebuke you and put these things before your eyes.
+4. **Conclusion (50:22–23)** - "Now consider this, ye that forget God" (You who forget God, think about this); Whoever offers a sacrifice of thanksgiving glorifies me; "to him that ordereth his conversation aright will I shew the salvation of God" (I will give him my salvation to him that orderseth his conversation aright).
+
+## Key scripture comparison
+- 50:1 The mighty God, even the LORD, hath spoken, and called the earth from the rising of the sun unto the going down thereof.
+- 50:5 Gather my saints together unto me; those that have made a covenant with me by sacrifice.
+- 50:10–12 For every beast of the forest is mine, and the cattle upon a thousand hills. I know all the fowls of the mountains: and the wild beasts of the field are mine. If I were hungry, I would not tell thee: for the world is mine, and the fulness thereof. I know all the birds of the mountains, and all the beasts of the field are mine. If I am hungry, I need not tell you, for the world and its fullness are mine.
+- 50:14–15 Offer unto God thanksgiving; and pay thy vows unto the most High: And call upon me in the day of trouble: I will deliver thee, and thou shalt glorify me. And call to me in the day of trouble, and I will deliver you, and you will glorify me.
+- 50:21 These things hast thou done, and I kept silence; thou thoughttest that I was altogether such an one as thyself: but I will reprove thee, and set them in order before thine eyes.
+- 50:23 Whoso offereth praise glorifieth me: and to him that ordereth his conversation aright will I shew the salvation of God.
+
+## Core understanding (in vernacular)
+- **"The Mighty God Jehovah" descends (50:1–6)**: The three gods' names are used together in the opening chapter (El Elohim YHWH, "Jehovah the Mighty God" in the Union Version) to show their majesty; God descends for judgment, with blazing fire ahead. 🎯 It is worth noting that the object of judgment is "His people" - the people who made a covenant with God through sacrifices (v5). God's judgment begins in His house (1 Peter 4:17); worshipers are tested first.
+- **"The livestock of a thousand mountains are also mine" (50:10–12)**:⭐ Famous saying through the ages: God does not need human sacrifices, because all things belong to Him - "the world is mine, and the fulness thereof". 🎯 This denies the pagan logic of "bribing God with sacrifices": God does not lack cattle or sheep; sacrifices are not "food" for God (v13 shall I eat the flesh of bulls?), but the response of the worshipper. Back to Exodus 19:5 "All the earth is mine", Psalm 24:1 The earth belongs to the Lord, and the fullness thereof.
+- **"Sacrifice of thanksgiving" (50:14, 23)**: The sacrifices God wants are "thanksgiving" and "praise" (praise). 🎯 This is the Old Testament foundation of "worship in spirit and truth" (John 4:24): external sacrifices point to internal thanksgiving; Hebrews 13:15 says "we should continually offer up a sacrifice of praise to God through Jesus." ⚠️ Note: God did not abolish the sacrificial system, but pointed out that the sacrifices are empty without thanksgiving and obedience (back to 1 Sam. 15:22 It is better to obey orders than to sacrifice; Psalm 40:6 Sacrifices do not please you).
+- **"You think I am just like you" (50:21)**: The most profound rebuke to the wicked: God is silent, and people actually think that God is "just like themselves" (unjust, tolerant of sin). 🎯 This is a deep form of idolatry: molding God into someone who condones my sin. God says, "I will rebuke you and set these things before your eyes" - God will open his mouth and show what people have done.
+- **Counterfeit Religion (50:16–20)**: The wicked preach laws and mention the covenant of God, but in reality they hate discipline, associate with thieves, partake of adulterers, and slander their brothers. 🎯 This is the Old Testament version of "having a form of godliness but betraying its true meaning" (2 Timothy 3:5); speaking Godly in words but worldly in deeds is the religion that God hates most.
+- **The salvation of "walking in the right way" (50:23)**: Ending: Those who glorify God with the sacrifice of thanksgiving, and those who ordereth his conversation aright (acting uprightly) will see God's salvation. 🎯 Salvation is not obtained by sacrifices, but is revealed by God to "those who walk in the right way"; the right way is the way of gratitude and obedience. Back to Link Verse 24 He who has clean hands and a pure heart will see God.
+
+## Literary Response
+- "The cattle upon a thousand hills" became an image in English proverbs and hymns, describing God's abundant provision (the hymn "All Belongs to the Lord").
+- "the world is mine, and the fulness thereof" echoes Psalm 24:1 and becomes a classic expression of "God's ownership".
+- "thou thought that I was altogether such an one as thyself" (you thought I was just like you) is the Bible's most bitter satire on "artificial gods", and is often quoted in later generations of atheist criticism and apologetics.
+- "Offer unto God thanksgiving" establishes the tradition of "thanksgiving is worship" and is still used in the Anglican Church's thanksgiving prayer.
+
+## Problem record
+- [ ] "I will not blame you for your sacrifices"——Did God discard the sacrifices? Or does it mean that "a sacrifice is empty without a heart"? How does it relate to the book of Hebrews on sacrifices?
+- [ ] "The livestock of a thousand mountains are mine" and "Offer yourself" (Romans 12:1): God does not need sacrifices, what else can man give to God?
+- [ ] "You think I am just like you" - How do people create gods "in their own image"? What is the difference between this kind of idol and a puppet idol?
+- [ ] A unique perspective on the Psalms of Asaph (50,73-83): What are the special concerns about worship and judgment in the Psalms of Asaph the Levite?

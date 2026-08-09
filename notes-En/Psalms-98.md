@@ -1,0 +1,34 @@
+# Psalm 98 · Selected Theme Notes · Sing a new song – His right hand and holy arm work salvation
+- Date: 2026-08-05
+- Method: Topic selection (KJV + Union Version + Vernacular)
+- Progress: 572 / 1188 (Psalm 98)
+
+## Paragraph structure
+1. **New Song and Salvation (98:1–3)**——“O sing unto the LORD a new song; for he hath done marvelous things: his right hand, and his holy arm, hath gotten him the victory” (The LORD hath made known his salvation: his righteousness hath he openly shewed in the sight of the He hath remembered his mercy and his truth toward the house of Israel: all the ends of the earth have seen the salvation of our God.
+2. "Make a joyful noise unto the LORD, all the earth: make a loud noise, and rejoice, and sing praise"; "Sing unto the LORD with the harp; with the harp, and the voice of a psalm"; Trumpets and sound of cornet make a joyful noise before the LORD, the King."
+3. **Creation and Judgment (98:7–9)** - "Let the sea roar, and the fulness thereof; the world, and they that dwell therein" (Let the floods clap their hands: let the hills be joyful together); "Before the LORD; for he cometh to judge the earth: with righteousness shall he judge the world, and the people with equity.”
+
+## Key scripture comparison
+- 98:1–3 O sing unto the LORD a new song; for he hath done marvelous things: his right hand, and his holy arm, hath gotten him the victory. The LORD hath made known his salvation: his righteousness hath he openly shewed in the sight of the heathen. He hath remembered his mercy and his truth toward the house of Israel: all the ends of the earth have seen the salvation of our God. Sing a new song to the LORD, for he has done wonderful things, and his right hand and holy arm work for salvation. The Lord invented his salvation and showed his righteousness in the sight of the nations. Remember his steadfast love and faithfulness toward the house of Israel; the salvation of our God has been seen on all ends of the earth.
+- 98:8–9 Let the floods clap their hands: let the hills be joyful together Before the LORD; for he cometh to judge the earth: with righteousness shall he judge the world, and the people with equity. For He has come to judge the earth; He will judge the world with righteousness, and the peoples with justice.
+
+## Core understanding (in vernacular)
+- **"Have done wonderful things, His right hand and holy arm work salvation" (98:1)**: The basis for singing the new song: God has completed salvation (victory). 🌍Return to link 15 Song of the Red Sea (the right hand exerts power), Isaiah 59:16 His arm saves; "the right hand and the holy arm": God himself wins the victory - salvation is God's work, not man's merit. ⏩ New Testament Perspective: Christ’s resurrection is the ultimate “wonderful thing” (link back to Luke 1:49 He who is powerful has done great things for me).
+- **"The LORD hath made known his salvation" - Union Version "invention" = publicly revealed (ancient meaning); salvation was "opened" before the eyes of the nations: "his righteousness hath he openly shewed in the sight of the heathen" - 🌍 Public display of salvation: not just for Israel, but for all nations to see. 🎯 Back to link Psalm 67:2 That your ways may be made known to the world, Isaiah 52:10 The Lord has revealed his holy hand in the sight of all nations.
+- **"Remember his mercy toward the house of Israel" (98:3)**: The basis for salvation: "He hath remembered his mercy and his truth toward the house of Israel" - God remembers (hesed+emeth pairing, back to link Psalm 89 lovingkindness and faithfulness, Exodus 2:24 God remembers his covenant). 🎯 "The ends of the earth will see the salvation of our God": ⭐ The proclamation of universal salvation - from Zion to the ends of the earth (Back to link Isaiah 52:10 All the ends of the earth will see the salvation of our God; Luke 3:6 All flesh will see the salvation of God).
+- **"Rejoice to the Lord, all the earth" (98:4)**: "Make a joyful noise unto the LORD, all the earth: make a loud noise, and rejoice, and sing praise" - loud cheers: Worship is not implicit, it is to make a loud noise. 🌍 Back to link Psalm 100:1 Shout to the Lord, all the world; musical instruments (v5-6): harps, hymns, trumpets, trumpets - a full worship band.
+- **"Joy before the LORD, the King" (98:6)**: "before the LORD, the King" - The object of the cheer: the King. 🎯 Back to link Psalm 47:2 The LORD Most High is a fearsome King, Psalm 95:3 Great King; it is fitting to shout for joy when the King is present.
+- **"May the waters clap their hands, and the mountains shout for joy" (98:8)**: Anthropomorphic worship of creation: The sea surges, the waters clap their hands, and the mountains shout for joy. 🌍 Back to link Psalm 96:11-12 The heavens rejoice, Isaiah 55:12 and all the trees of the field clap their hands; ⏩ Creation participates in the final worship (Revelation 5:13 All creation hears me). 🎯 The waters and the mountains: the largest and most silent creation shouts for joy - the whole universe responds to the King's rule.
+- **"For he cometh to judge the earth" (98:9)**: "for he cometh to judge the earth" - the coming of judgment is a reason to rejoice (for the righteous): "with righteousness shall he judge the world, and the people with equity" - righteousness (righteousness) + justice (equity). 🌍 Back to link Psalm 96:13 Judge the world with righteousness, judge the nations with faithfulness, Revelation 19:11 Judge and fight with righteousness;🎯 The coming of judgment is not a fear (for the righteous) but the culmination of joy - because the King comes to correct all unrighteousness.
+
+## Literary Response
+- "His right hand, and his holy arm, hath gotten him the victory" is the declaration that "salvation is the work of God", an echo of the Song of the Red Sea (Exodus 15).
+- "all the ends of the earth have seen the salvation of our God" (all the ends of the earth have seen the salvation of our God) became the text of the Christmas/salvation liturgy (Luke 2:30 My eyes have seen your salvation).
+- "Let the floods clap their hands" is a classic image of "creation worship", cited in hymns and ecological theology.
+- "he cometh to judge the earth" is the same as Psalm 96:13, becoming the announcement of Advent.
+
+## Problem record
+- [ ] "His right hand and holy arm work salvation" and "Salvation is the work of God": the relationship with "justification by faith" (Ephesians 2:8-9)?
+- [ ] "The ends of the earth have seen the salvation of our God" and salvation history: When did the Old Testament come true, and when did it come true in Christ?
+- [ ] The joy of creation (98:7-8) and "the groaning and travail of creation" (Romans 8:22): How are the two unified?
+- [ ] This article is highly similar to 96: What is the relationship between the two poems and their respective focuses?

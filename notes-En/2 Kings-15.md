@@ -1,0 +1,51 @@
+# 2 Kings 15 · Intensive reading notes - Azariah and the kings of Israel: Your descendants will sit on the throne of Israel to the fourth generation
+
+- Date: 2026-08-02
+- Method: Intensive reading (KJV + Union Version + Vernacular)
+- Progress: 324 / 1188 (2 Kings 15)
+
+## Paragraph structure
+
+1. **Peace and Leprosy for Azariah (15:1-7)**: Azariah son of Amaziah, king of Judah, reigned for fifty-two years and did what was right in the sight of the LORD ("he did that which was right in the sight of the LORD"), but the high place was not destroyed; the LORD struck him and made him leprosy until the day of his death, and he lived in several other palaces ("and diwelt in a several house"), his son Jotham managed the household.
+
+2. **Zechariah and Shallum: The fourth generation covenant of Jehu was fulfilled (15:8-16)**: Zechariah reigned as king of Israel for six months and did evil and did not turn away from the sins of Jeroboam; Shallum rebelled, killed him in front of the people and usurped the throne - "This is what Jehovah promised Jehu in the past: Your descendants will sit on the throne of Israel to the fourth generation; this word has indeed come true" (15:12). Shallum only reigned for a month before he was killed by Menahem who came up from Tirzah.
+
+3. **Menahem: Spend money to buy peace for ten years (15:17-22)**: Menahem reigned as king of Israel for ten years and did evil. King Pul of Assyria came to attack, and Menahem gave him a thousand talents of silver ("Menahem gave Pul a thousand talents of silver"), and demanded fifty shekels from each of the rich men before the king of Assyria returned.
+
+4. **Pekah and Pekah: Cycle of usurpation and captivity in the north (15:23-31)**: Pekah reigned for two years, and was killed by the general Pekah in the palace guard; Pekah reigned for twenty years, and did evil; King Tiglath-pileser of Assyria captured all the lands of Eyon, Abel-Belmachah, Anor, Kedesh, Hazor, Gilead, Galilee, and Naphtali, and carried the inhabitants captive to Assyria ("carried them"). captive to Assyria"); Hoshea also killed Pekah and succeeded to the throne.
+
+5. **Jotham: Right but Not Completed (15:32-38)**: Jotham reigned as king of Judah for sixteen years, and he did what was right in the sight of the Lord, imitating his father Uzziah, but the high places were not destroyed; he built the upper gate of the temple of the Lord. At that time the LORD began to send Rezin and Pekah, kings of Syria, to attack Judah. Jotham slept with his ancestors, and his son Ahaz succeeded him as king (see the next chapter for details of Ahaz's evil deeds).
+
+## Key scripture comparison
+
+- **15:3** "And he did that which was right in the sight of the LORD, according to all that his father Amaziah had done."
+- **15:5** "And the LORD smote the king, so that he was a leper unto the day of his death, and dwelt in a several houses."
+- **15:10** "And Shallum the son of Jabesh conspired against him, and smote him before the people, and slew him, and reigned in his stead."
+- **15:12** "This was the word of the LORD which he spake unto Jehu, saying, Thy sons shall sit on the throne of Israel unto the fourth generation. And so it came to pass." This was the word of the LORD which he spake unto Jehu, saying, Thy sons shall sit on the throne of Israel unto the fourth generation.
+- **15:19** "And Pul the king of Assyria came against the land: and Menahem gave Pul a thousand talents of silver, that his hand might be with him to confirm the kingdom in his hand."
+- **15:29** "In the days of Pekah king of Israel came Tiglathpileser king of Assyria, and took Ijon, and Abelbethmaachah, and Janoah, and Kedesh, and Hazor, and Gilead, and Galilee, all the land of Naphtali, and carried them captive to Assyria." In the days of Pekah king of Israel, Tiglath-pileser king of Assyria came and captured Eyon, Abel-bed-maacah, Onor, Kedesh, Hazor, Gilead, Galilee, and all Naphtali, and carried away all the inhabitants of these places captive to Assyria.
+- **15:34-35** "And he did that which was right in the sight of the LORD: he did according to all that his father Uzziah had done. Howbeit the high places were not removed: the people sacrificed and burned incense still in the high places." Jotham did what was right in the sight of the LORD, imitating all that his father Uzziah had done; but the high places were not removed, and the people sacrificed and burned incense still in the high places.
+
+## Core understanding (in vernacular)
+
+- **Hidden Diseases of the Righteous King: High Places and Leprosy (15:1-7)**: Azariah had been in the upright position for fifty-two years, but still kept the high places - "But the high places have not been destroyed, and the people are still offering sacrifices and burning incense there" (15:4). Worship was not completely converted, and God still disciplined him with leprosy ("he was a leper unto the day of his death"). 🎯 Leprosy separates people from the temple, just like sin separates people from God. In the New Testament, Jesus personally cleansed the lepers (Luke 5:12-14), achieving true cleansing. ⚠️ On the surface, "he acted righteously but was met with disaster", but 2 Chronicles 26:16 points out the reason: since he was strong, he became arrogant, went into the temple to burn incense, and overstepped his priestly duties - God is patient, but not scornful.
+- **Fulfillment of the Four Generations and the Rise of Assyria (15:8-12, 29)**: God once said to Jehu, "Your descendants will sit on the throne of Israel until the fourth generation" (15:12, see 10:30). From Jehoahaz, Joash, Jeroboam II to Zechariah, these words came true - the house of Jehu ended here. After that, Israel fell into a chain of "killing kings and usurping the throne." ⚖️ God’s promise was fulfilled accurately, and even the time limit of judgment was clearly calculated; at the same time, the shadow of Assyria (Pul, Tiglath-pileser) began to shroud, and the end of the northern kingdom was approaching.
+- **Cycle of usurping the throne: Kingdom won by sword (15:10, 14, 25, 30)**: Shallum killed Zechariah, Menahem killed Shallum, Pekah killed Pekah, and Hoshea killed Pekah - each sentence is "conspired against him... and slew him, and reigned in his stead". He relied on the sword to seize the throne, but he was eventually taken away by the sword. 🌍 This echoes the words of Jesus: "Whoever takes up the sword will perish by the sword" (Matthew 26:52). The Israelites rejected God's anointed king and could only kill each other.
+- **Menahem's ransom: peace bought with money (15:19-20)**: King Pul of Assyria came to attack, and Menahem gave a thousand talents of silver ("a thousand talents of silver"), and demanded fifty shekels from each of the rich men. After feeding Assyria, he "went back and did not stay in the country." This is a political bet to extort foreigners in exchange for foreign protection. The more the country buys, the more unstable it becomes. ⚠️ One thousand talents is equivalent to more than thirty tons of silver. When converted, it almost empties the private pockets of the wealthy households in the country - buy peace from people, and ultimately return it to God with interest.
+- **Jotham built the temple and the high place was not destroyed (15:32-35)**: Jotham acted righteously and built the upper gate of the house of the LORD ("He built the higher gate of the house of the LORD"), but the high place was not destroyed - the temple was rebuilt, and the center of worship was not unified. 🎯 The door leading to the temple can be built new, but Christ, "I am the door" (John 10:9), is the only way for people to come to God; external buildings cannot replace true worship. ⚠️ The kings of Judah continued to "act righteously but did not destroy the high places", and the accumulated compromises finally broke through in the generation of Ahaz (see next chapter).
+- **The beginning of the judgment: the captivity of the northern kingdom (15:29)**: Tiglath-pileser took away all the land of Galilee and Naphtali, and "carried them captive to Assyria" ("carried them captive to Assyria") - this was the first major cession of the northern kingdom's captivity, and there were only more than twenty years left before the fall of Samaria (2 Kings 17). God used Assyria to execute judgment on the northern kingdom that worshiped the golden calf, fulfilling the retribution for the sins of Jeroboam's family. 🌍 The modern archaeological chronology of Tiglath-pileser III (now in the British Museum) also records military operations against Israel, which is mutually corroborated with the scriptures.
+
+## Literary Response
+
+- Zechariah (15:8) means "the remembrance of the Lord": This king, who only reigned for six months and was killed, has a name that declares that God has not forgotten His promises and pursuits.
+- The two titles of the Assyrian king, "Pul" (15:19) and "Tiglath-pileser" (15:29), refer to the same person, forming two echoing Assyrian records.
+- The sentence pattern "Jehovah sends disasters and kings" is consistent with "Jehovah sends... to attack" that appears repeatedly throughout the book - the master of history is God, not Assyria.
+- The "several house" of leprosy echoes the leper cleansing regulations in Leviticus 13-14, and also previews the grace narrative of Jesus cleansing lepers.
+- The repeated "do not depart from the sin in which Jeroboam son of Nebat made the Israelites sin" is like a heavy refrain, sung from chapter 14 to the overthrow of the northern kingdom.
+
+## Problem record
+
+- [ ] Azariah reigned for fifty-two years, one of the longest reigns among the kings of Judah. Why does Kings only record his achievements in seven verses?
+- [ ] Are Pul in 15:19 and Tiglath-pileser in 15:29 different names of the same Assyrian king? Why are there two titles?
+- [ ] Mena now took fifty shekels (approximately several hundred grams of today's silver) from "all the rich". What impact did this kind of plundering have on the social structure of the Northern Kingdom?
+- [ ] Jotham and Azariah both "walked uprightly but did not destroy the high places." Chapter 26 of 2 Chronicles also reveals Uzziah's pride - does God measure a king by his "uprightness" or by his "heart"?

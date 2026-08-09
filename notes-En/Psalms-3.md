@@ -1,0 +1,29 @@
+# Psalm 3 · Topic Selected Notes - Lamentations of David: The Lord protects me when I lie down to sleep and when I wake up
+- Date: 2026-08-02
+- Method: Topic selection (KJV + Union Version + Vernacular)
+- Progress: 477 / 1188 (Psalm 3)
+
+## Paragraph structure
+1. The enemy is fierce (3:1-2): "Lord, how are they increased that trouble me!" The number of enemies increased, many people rose up to attack, and some even said, "There is no help for him in God" - He had no help from God.
+2. Turn to the Lord (3:3): "thou, O LORD, art a shield for me; my glory, and the lifter up of mine head" - The Lord is a shield all around, and the glory, and the lifter up of mine head.
+3. Praying and sleeping (3:4-6): "he heard me out of his holy hill" and "I laid me down and slept; I awake" and "I will not be afraid of ten thousands of people" and "I will not be afraid of ten thousands of people".
+4. Prayer and assurance of victory (3:7-8): "Arise, O LORD; save me" Ask God to arise; break the jawbone and break the teeth of the wicked; "Salvation belongeth unto the LORD" Salvation belongs to the Lord.
+
+## Key scripture comparison
+- 3:1-2 LORD, how are they increased that trouble me! …Many there be which say of my soul, There is no help for him in God.
+- 3:3 But thou, O LORD, art a shield for me; my glory, and the lifter up of mine head.
+- 3:4-5 I cried unto the LORD with my voice, and he heard me out of his holy hill. …I laid me down and slept; I awake; for the LORD sustained me. I cried unto the LORD with my voice, and he heard me out of his holy hill. The Lord protects me when I lie down to sleep and when I am awake.
+- 3:6 I will not be afraid of ten thousands of people, that have set themselves against me round about.
+- 3:8 Salvation belongeth unto the LORD: thy blessing is upon thy people.
+
+## Core understanding (in vernacular)
+- **The Lord protects me when I lie down to sleep and when I am awake (3:1-6)**: When Absalom defected, David even slept peacefully - it was not that he had few enemies, but that God was watching over him. The shield around (not "one" shield) means that God protected him from all sides; thousands of enemies surrounded him, but he was not afraid. 🎯 The Lord Jesus also entrusted his life to God the Father in Gethsemane, saying, "Father, into your hands I commend my soul." In the New Testament, Paul said, "Whether we are awake or asleep, we all live with the Lord" (1 Thessalonians 5:10) - Those who are in God's hands are under His care whether they wake or sleep. ⚠️ The original text of "I'm awake" can also be read as "I'm awake/awakened", emphasizing that God takes the initiative to protect, not David's own strength. 🌍 "Sleep" in Hebrew wisdom often means complete trust: a king who can sleep is a king who is entrusted.
+- **Salvation belongs to the Lord (3:8)**: The psalm ends with "the belonging of salvation" - it does not rely on swords or human plans. The authority for salvation lies entirely with God. In the background of 2 Samuel 15-18, David was chased by his own son and fled from Jerusalem in disgrace. However, during his escape, he wrote "Salvation belongs to the Lord". This shows that his faith was not based on the safety of the throne, but only on God. 🎯 This verse is an echo of "Jonah's Prayer" and the soteriology of the entire Bible: "Salvation is from the Lord" (Jonah 2:9); in the New Testament, Peter said, "Besides him there is salvation in no one else" (Acts 4:12). 🌍 David’s lamentation did not remain a complaint, but became a treasure trove of psalms - later pilgrims, captives, and believers of all ages learned from here to "hand over your enemies to God."
+- **The Lord is my shield around me and my glory, who lifts up my head (3:3)**: What the enemy said was "God will not help him", but what David declared was "God is my shield". The shield blocks arrows, the glory shines, and the head is raised to gain dignity—God’s three protections: safety, identity, and dignity. 🎯 The shield of New Testament believers is faith (Ephesians 6:16), and what makes us lift our heads is the redemption of Christ, which enables us to see God with confidence. ⚠️ David did not say "I have no enemies", but said "among the enemies, God is still a shield" - faith is not denying the environment, but seeing God in the environment.
+- **Call to the LORD with my voice, and he will answer me from his holy mountain (3:4)**: David spoke out the pain in his heart; God answered on the "holy mountain" (Zion, where the Ark of the Covenant is). The call of the voice means authenticity, urgency, and no pretense. 🎯 The New Testament says that when we call "Abba, Father", the Holy Spirit groans and prays on our behalf (Romans 8:15, 26); God no longer answers on Mount Zion, but answers in Christ. 🌍 "Holy Mountain" echoes "Mount Zion" in Chapter 2, pointing to the place where God established the king to rule.
+- **Please get up! My God, please save me (3:7)**: David asked God to "get up" - like the ark of the covenant setting out, like the judge holding court, the enemy is defeated when God moves. Smashing the jawbone and breaking the teeth is the complete humiliation and disarming in Old Testament poetry. 🎯 The most glorious fulfillment of this cry of "ask God to arise" in the New Testament is the resurrection of Christ from the dead - God "raised him from the dead" (Acts 13:30), and the enemies of the tomb were completely defeated.
+
+## Problem record
+- [ ] "Selah" in 3:2 appears twice here. What does it remind readers to pause and meditate each time?
+- [ ] How does David's escape from Absalom (2 Samuel 15-17) correspond to the details of Psalm 3 - was the place where he "sleeped" really a sleep in despair?
+- [ ] 3:8 How is "salvation belongs to the Lord" consistent with the theme of "salvation" in the entire book of Psalms (such as Psalms 22 and 118)?

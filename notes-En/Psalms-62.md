@@ -1,0 +1,37 @@
+# Psalm 62 · Topic Selected Notes · David’s Trust—My heart is silent, waiting for God
+- Date: 2026-08-05
+- Method: Topic selection (KJV + Union Version + Vernacular)
+- Progress: 536 / 1188 (Psalm 62)
+
+## Paragraph structure
+1. **Silent Trust (62:1–4)**——“Truly my soul waiteth upon God: from him cometh my salvation”; “He only is my rock and my salvation; he is my defence; I shall not be greatly moved" (He alone is my rock and my salvation, He is my tower, I will not be shaken); how long will you all attack one person? They consulted among themselves to push him down from his high position, "they bless with their mouth, but they curse inwardly" (Although their mouths bless, their hearts curse).
+2. **Reaffirmation and Calling (62:5–8)** - "My soul, wait thou only upon God; for my expectation is from him" (My heart, you should be silent and wait exclusively for God, because my hope comes from him); He alone is my rock, I will not be shaken; "In God is my salvation and my glory" (My salvation, my glory are all in God); "Trust in him at all times; ye people, pour out your heart before him: God is a refuge for us."
+3. **Vanity and Power (62:9–12)** - "Surely men of low degree are vanity, and men of high degree are a lie: to be laid in the balance, they are altogether lighter than vanity" (The lower class are vanity, and the upper class are also false, and they will float on the scale, and together they are lighter than air); do not bully others, and do not be proud of robbery, and do not take it to heart if the treasure increases; "God hath spoken once; twice have I heard this; that power belongseth unto God" (God has said once and twice, I have heard, even the power belongs to God); "Also unto thee, O Lord, belongeth mercy: for thou renderest to every man according to his work" (Lord, the mercy is also yours, for you repay every man according to his work).
+
+## Key scripture comparison
+- 62:1–2 Truly my soul waiteth upon God: from him cometh my salvation. He only is my rock and my salvation; he is my defence; I shall not be greatly moved. He alone is my rock, my salvation, and my tower, and I will not be shaken.
+- 62:5–6 My soul, wait thou only upon God; for my expectation is from him. He only is my rock and my salvation: he is my defence; I shall not be moved. He alone is my rock, my salvation, He is my tower, and I will not be shaken.
+- 62:8 Trust in him at all times; ye people, pour out your heart before him: God is a refuge for us. Selah. God is our refuge.
+- 62:9 Surely men of low degree are vanity, and men of high degree are a lie: to be laid in the balance, they are altogether lighter than vanity.
+- 62:11–12 God hath spoken once; twice have I heard this; that power belongseth unto God. Also unto thee, O Lord, belongeth mercy: for thou renderest to every man according to his work. Lord, mercy is also yours, for you repay everyone according to his deeds.
+
+## Core understanding (in vernacular)
+- **"My heart is silent, waiting for God" (62:1, 5)**: Repeated twice. 🎯 "Silent" (waiteth/quietly hanging hands) is connected with "only": silent trust is "just waiting for God" - not hurried, not anxious, not turning to other sources of reliance. Back to the link [[1496. Rest and know that I am God]], Psalm 37:7 Rely in silence. 🌍 Note: This is not silent meditation, but directional silence of "waiting on God"; the salvation that follows "from God" shows that the content of silence is looking up.
+- **"He alone is my rock" (62:2, 6)**: The second group of refrains: rock, salvation, high tower - three titles; from "I will not be shaken" (v2) to "I will not be shaken" (v6): Faith progresses. 🎯 "Only" (only) exclusive: Do not put anyone else (people, wealth, power) into the "rock" position. Back to Psalm 18:2 The Lord is my rock; Matthew 7:24 The house is built on the rock.
+- **"The mouth blesseth, but the heart curseth" (62:4)**: A picture of the enemy: planning to overthrow him, loving lies, and duplicity. 🎯Reply to Psalm 28:3: Speak peace but have evil in your heart. Psalm 55:21: A mouth is like butter, but a heart hides a knife; this is another portrayal of the "deceitful tongue". David remained silent and trusting during the siege—not treating others with their own evil in return.
+- **"pour out your heart before him" (62:8)**: "pour out your heart before him"——⭐ Call the congregation: "pour out your heart before him". 🌍 Pouring out one’s heart is a prayer without reservation (linked back to Psalm 42:4 I poured out my heart, 1 Sam. 1:15 Hannah poured out her heart). 🎯 God is not only worthy of "polite prayers", He is worthy of all pouring out - including anger, fear, and despair. There is no contradiction between silent trust and pouring out your heart: the former is the direction, and the latter is sincerity.
+- **"If placed in the scales, they will float" (62:9)**: A sober assessment of the powerful: The lowly are empty, the high-minded are false, and they are lighter than air when placed in the scales. 🎯 Psalm 40:15 All peoples are like a drop in a bucket and a speck of dust on a scale; Psalm 39:5 The world is completely delusional. The weight of a person (no matter high or low) is as light as air on God's scale - so "don't bully others, don't be proud of robbery, don't take it seriously when your treasure increases" (v10).
+- **"God hath spoken once; twice have I heard this" - God hath spoken once; twice have I heard this" - God's repeated revelation (such as Joseph's twin dreams, Pharaoh's twin dreams, Genesis 41:32, repetition is for establishment). 🎯 The core of what David heard: power belongseth unto God. The attribution of abilities determines the direction of reliance.
+- **"repay to every man according to his work" (62:12)**: "thou renderest to every man according to his work"——⭐ Paul quoted this sentence in Romans 2:6 about God's righteous judgment. 🎯 God is not only "powerful", but also "mercy" - power and mercy coexist; retribution for everyone's deeds is a righteous necessity. This does not contradict "justification by faith": justification is the foundation, and retribution is the measure of judgment (2 Corinthians 5:10: Receive retribution according to your deeds).
+
+## Literary Response
+- "My soul waiteth upon God" is the most beautiful expression of "silent trust" in the KJV, from which the hymn "Silent Waiting" comes.
+- "Pour out your heart before him" (pour out your heart before him) has become a biblical motto for "honest prayer" and is often quoted in prayer schools (such as Bonds' "The Praying Man").
+- "Lighter than vanity" (lighter than air) is the ultimate expression of "human vanity", echoing "our essence is like a dream" in Shakespeare's "The Tempest".
+- "Power belongseth unto God" (all power belongs to God) is a concise declaration of "God's sovereignty", which is cited in Calvin's Institutes of Christianity to discuss omnipotence.
+
+## Problem record
+- [ ] "Silence" and "Pouring your heart out": How to unify silent waiting and pouring out prayer? What is the order of the two practices?
+- [ ] "Repay each man according to his works" and "justification by faith" (Romans 3-4): How does Paul reconcile "repay each man according to his works" and "justification"?
+- [ ] The hypocrisy of "blessing with the mouth but cursing with the heart": relationship with the Pharisees (Matthew 23)? How to identify and deal with it?
+- [ ] 62:11 "God spoke once and twice" - Repeated pattern of revelation (Twin Dreams in Genesis 41): How is "twice" used for emphasis in the Bible?

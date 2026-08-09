@@ -1,0 +1,37 @@
+# Psalm 45 · Selected Notes on Theme · Wedding Poems from the Descendants of Korah – Your throne is forever and ever
+- Date: 2026-08-05
+- Method: Topic selection (KJV + Union Version + Vernacular)
+- Progress: 519 / 1188 (Psalm 45)
+
+## Paragraph structure
+1. **The King's Beauty and Victory (45:1–5)** - "My heart is inditing a good matter... my tongue is the pen of a ready writer" (My heart is inditing a good matter... my tongue is the pen of a ready writer); You are more beautiful than the world, and your mouth is full of grace; O Mighty One, with a sword on your side, you are full of glory and majesty; for truth, humility, and righteousness, you ride on in your chariot, and you are victorious; your arrows strike the heart of the king's enemies.
+2. **The king’s divinity and anointing (45:6–9)**——“Thy throne, O God, is for ever and ever: the scepter of thy kingdom is a right sceptre" (O God, your throne is forever and your kingdom is upright); you love righteousness and hate sin, so God has anointed you above your companions with the oil of joy; your clothes are scented with myrrh, aloes, cinnamon, and your ivory palace has stringed instruments; the queen stands at your right hand wearing the gold of Ophir.
+3. **Advice to the Bride (45:10–15)**——“Hearken, O daughter, and consider, and incline thine ear; forget also thine own people, and thy father’s "Hear, think, and listen; remember not your people or your father's house." The king will be envious of your beauty. He is your Lord, and you must worship him. The people of Tyre will come and give you gifts. The princess will be in great splendor in the palace. She will be brought to the king in beautiful clothes and enter the palace with joy.
+4. **The king's descendants and name (45:16–17)** - "Instead of thy fathers shall be thy children, whom thou mayest make princes in all the earth" (your descendants will succeed your ancestors, and you will make them kings in all the earth); "I will make thy name to be remembered in all generations" (I will make your name be remembered in all generations), and all peoples will praise you forever and ever.
+
+## Key scripture comparison
+- 45:1–2 My heart is inditing a good matter: I speak of the things which I have made touching the king: my tongue is the pen of a ready writer. Thou art fairer than the children of men: grace is poured into thy lips: therefore God hath blessed thee for ever. You are more beautiful than the world, and your mouth is full of grace, so God bless you forever.
+- 45:6–7 Thy throne, O God, is for ever and ever: the sceptre of thy kingdom is a right sceptre. Thou lovest righteousness, and hatest wickedness: therefore God, thy God, hath anointed thee with the oil of gladness above thy fellows. You love righteousness and hate sin, so God, your God, anoints you with the oil of joy more than your companions.
+- 45:10–11 Hearken, O daughter, and consider, and incline thine ear; forget also thine own people, and thy father's house; So shall the king greatly desire thy beauty: for he is thy Lord; and worship thou him.
+- 45:13 The king's daughter is all glorious within: her clothing is of wrought gold.
+- 45:17 I will make thy name to be remembered in all generations: therefore shall the people praise thee for ever and ever.
+
+## Core understanding (in vernacular)
+- **"Your throne is for ever and ever" (45:6)**: The core of the whole theology: the poet said to the king, "Your throne, O God, is for ever and ever" - the king is called "God". ⭐ Hebrews 1:8–9 quotes this verse directly about Christ: "But of the Son it is said: Thy throne, O God, is for ever and ever." 🌍 This is a rare "king is divinity" passage in the Old Testament; Jewish interpretations interpret it as "speaking in the name of God" or a Messiah type, and the New Testament confirms that it ultimately points to Christ.
+- **Wedding Psalms and the Messiah (45:2–5)**: "Thou art fairer than the children of men: grace is poured into thy lips" - the king's beauty and gracious words; Luke 4:22 The crowds marveled at "the gracious words that came out of Jesus' mouth." 🎯 The king goes to war for "truth, humility, and righteousness" - not for conquest, but for justice; this depicts the ideal king, fully realized in Christ.
+- **"You love righteousness and hate sin" (45:7)**: The reason why the king was anointed with the oil of joy: you love righteousness and hate sin. 🎯 Justice and hatred are two sides of the same coin: love what God loves and hate what God hates. Back to Psalm 1 The righteous and the wicked, Psalm 97:10 You who love the LORD, hate sin.
+- **Exhortation to the bride (45:10–11)**: "forget also thine own people, and thy father's house... he is thy Lord; and worship thou him" - the bride must abandon her old home and be loyal to the king. 🌍 In the context of marriage, this is "leaving your father and mother and joining your husband" (Genesis 2:24); the New Testament typifies the church and Christ in this way: the church must abandon the old world and be loyal to the bridegroom, Christ (Revelation 19:7, the wedding supper of the Lamb; 2 Corinthians 11:2, presenting you as chaste virgins to Christ).
+- **"The princess is extremely glorious in the palace" (45:13)**: "all glorious within" - the glory of the princess is "within". 🎯 External gold ornaments (v9, 13-14) are not as good as the inner beauty; this echoes 1 Peter 3:3-4, "Let not your hair be adorned with braided hair, or gold, or fine clothes, but let within you a gentle and quiet spirit." The beauty of the church is "inside."
+- **"Your name will be remembered by all generations" (45:17)**: Ending: The king's name will be remembered by all generations, and all people will give thanks forever. 🎯 This is fulfilled in Christ: His name is "above all names" (Philippians 2:9); at the same time, the psalmist's pen ("My tongue is a swift pen") also predicts that the glory of this king will be passed down to future generations through words - exactly the psalm we read today.
+
+## Literary Response
+- "Thy throne, O God, is for ever and ever" is one of the most frequently quoted Old Testament passages in the KJV (Hebrews 1:8); it is also a core passage in the Christological debate.
+- "Grace is poured into thy lips" (mouths are full of grace) echoes Luke 4:22 and becomes a literary confirmation of "the gracious word of Christ".
+- This poem is an example of "royal psalm": the king's beauty, expeditions, wedding banquets, and descendants - literary rivals the ancient Near Eastern court poems, but points the king to God.
+- The bridal exhortation ("Remember not your people and your father's house") has been used by spiritual traditions throughout the ages as a metaphor for "the believer's break with the world" (e.g. Calvin's Commentary on the Psalms).
+
+## Problem record
+- [ ] 45:6 "Your throne, O God" - What is the connection between the Old Testament usage of the king as "god" (elohim) (such as Exodus 7:1 Moses as God) and the New Testament Christology (Hebrews 1:8)?
+- [ ] The historical background of this poem: Solomon marries an Egyptian princess? How to coexist with the Messianic interpretation ("already fulfilled" and "still to be fulfilled")?
+- [ ] "all glorious within" - the correspondence between "the beauty within" and "the bride adorned" in Revelation (Revelation 21:2)?
+- [ ] How do wedding psalms become texts of "ecclesiology" (Christ and the Church)? Where are the legal boundaries of typological interpretation?

@@ -1,0 +1,38 @@
+# Psalm 97 · Selected Topic Notes · The Lord reigns—clouds and darkness are around him
+- Date: 2026-08-05
+- Method: Topic selection (KJV + Union Version + Vernacular)
+- Progress: 571 / 1188 (Psalm 97)
+
+## Paragraph structure
+1. **Display of Kingly Power (97:1–6)**——“The LORD reigneth; let the earth rejoice; let the multitude of isles be glad thereof” (The LORD reigns, may the earth be happy, may the islands rejoice); “Clouds and darkness are round about him: righteousness and judgment are the habitation of his throne”; “A fire goeth before him, "The hills melted like wax at the presence of the LORD, at the presence of the Lord of the whole earth" (the mountains melted like wax at the presence of the LORD, the Lord of the whole earth);
+2. **The shame of idols and the joy of Zion (97:7–9)** - "Confounded be all they that serve graven images, that boast themselves of idols: worship him, all ye gods"; "Zion heard, and was glad; and the daughters of Judah rejoiced because of thy judgments, O LORD" (O LORD, Zion will rejoice at your judgment, and all the cities of Judah will rejoice); "For thou, LORD, art high above all the earth: thou art exalted far above all gods" (for you, LORD, are exalted far above all gods).
+3. **Exhortation to the righteous (97:10–12)** - "Ye that love the LORD, hate evil: he preserveth the souls of his saints; he delivereth them out of the hand of the wicked" (You who love the LORD, hate evil; he preserves the lives of his saints and delivers them out of the hand of the wicked); "Light is sown for the righteous, and gladness for the upright in" heart" (to spread light is for the righteous, to prepare joy for the upright); "Rejoice in the LORD, ye righteous; and give thanks at the remembrance of his holiness" (You righteous, rejoice in the LORD, and give thanks to his holy name, which may be remembered).
+
+## Key scripture comparison
+- 97:1–2 The LORD reigneth; let the earth rejoice; let the multitude of isles be glad thereof. Clouds and darkness are round about him: righteousness and judgment are the habitation of his throne. Clouds and darkness are around him; righteousness and justice are the foundation of his throne.
+- 97:5 The hills melted like wax at the presence of the LORD, at the presence of the Lord of the whole earth.
+- 97:10–11 Ye that love the LORD, hate evil: he preserveth the souls of his saints; he delivereth them out of the hand of the wicked. Light is sown for the righteous, and gladness for the upright in heart. To spread light is for the righteous, to prepare joy for the upright.
+
+## Core understanding (in vernacular)
+- **"The Lord reigns, let the earth be happy" (97:1)**: announcement of the throne (link back to Psalms 93, 96, 99 Throne Psalm Group); "Let the islands rejoice": multititude of isles - the distant islands (the ends of the nations) also rejoice: the scope of royal power reaches to the ends of the earth. 🌍 Back to link Isaiah 42:10 Let the seafarers sing a new song to the LORD, and all that is in the sea, and the islands and their inhabitants.
+- **"Clouds and darkness are round about him" (97:2)**: "Clouds and darkness are round about him" - God's majesty is covered by clouds and darkness (cannot be seen directly). 🌍 Back to Exodus 19:9 I will come to you in a dense cloud, Exodus 19:18 Mount Sinai smoking, Deuteronomy 4:11 Clouds and darkness; the "hiddenness" of God's glory: His glory is so strong that it is covered with clouds (Back to Psalm 18:11 He uses darkness as a hiding place). 🎯 But the foundation of the throne is "righteousness and judgment" - hidden glory and revealed righteousness coexist (link back to Psalm 89:14 righteousness and judgment are the foundation of the throne).
+- **"A fire goeth before him, and burneth up his enemies" - Fire is the companion of God's judgment/presence (Exodus 3, bush fire, Exodus 19, consuming fire, Hebrews 12:29 Our God is a consuming fire). 🎯 “The mountains digest like wax” (97:5): Creation melts before the King—mountains (symbols of power) weigh nothing before the “Lord of all the earth.”
+- **"The heavens declare his righteousness, and all the people see his glory" (link back to Psalm 19:1) + The universality of the glory.
+- **"Worship him, all ye gods" (97:7)**:⭐ "worship him, all ye gods" - even "gods" (spiritual beings) must worship Jehovah. 🌍 Link back to Hebrews 1:6 God’s angels will worship him (quoting this psalm refers to Christ!): The author quotes this verse in Hebrews 1 to prove that Christ is superior to the angels. 🎯 The shame of idols (v7 Anyone who serves graven images is put to shame) is juxtaposed with the worship of gods: all spiritual authority is under the Lord.
+- **"Zion heard, and was glad; and the daughters of Judah rejoiced because of thy judgments" - Zion rejoiced because of God's "judgments" (judgments/righteousness): the righteous do not fear judgment, but rejoice in righteousness. 🎯 Back to link Psalm 48:11 Rejoice in your judgments, Psalm 96 The whole earth shouts for joy.
+- **"You are exalted far above all gods" (97:9)**: "thou art exalted far above all gods" - above all gods (link back to Psalms 95:3, 96:4); the general verdict on the idol system: Jehovah is supreme.
+- **"Ye that love the LORD, hate evil" (97:10)**:⭐ "Ye that love the LORD, hate evil" - Loving God and hating sin are two sides of the same coin. 🌍 Back to link Psalm 119:104 I hate every false way, Romans 12:9 Hate evil, and hold close to good, Hebrews 1:9 You love righteousness and hate sin (referring to Christ); 🎯 The direction of love determines the direction of hate: those who love God hate sin (not sinners). The next promise: God will protect his saints and deliver them from the hand of the wicked.
+- **"Light is sown for the righteous, and gladness for the upright in heart" (97:11)**: "Light is sown for the righteous, and gladness for the upright in heart" - Light is "sown" like seeds: the dawn prepared for the righteous. 🌍 Back to link Psalm 112:4 The upright see light in darkness, Proverbs 4:18 The path of the righteous is like the light of dawn shining brighter and brighter; 🎯 Even if the environment is dark, the light of the righteous has been sown.
+- **"give thanks at the remembrance of his holiness" (97:12)**: "give thanks at the remembrance of his holiness" - give thanks in remembrance of God's holiness. 🌍 Back to link Psalm 30:4 Remember His holy name, Psalm 99:3 His name is holy; Ending: The righteous rejoice in the Lord (Back to Phil 4:4 Rejoice in the Lord).
+
+## Literary Response
+- "The LORD reigneth; let the earth rejoice" (The LORD reigneth; let the earth rejoice) is the proclamation of the throne hymn, the hymn "The Lord reigns" is traditional.
+- "Clouds and darkness are round about him" is an image of "the hidden glory of God", cited in Puritan theology (deus absconditus).
+- "worship him, all ye gods" (worship him, all ye gods) is quoted in Hebrews 1:6 to prove that Christ is superior to the angels and is a key Old Testament text in "Christology".
+- "Ye that love the LORD, hate evil" has become the motto of the "Ethics of Love and Hate" and is quoted in hymns and ethical teachings.
+
+## Problem record
+- [ ] "Clouds and darkness" and "the throne of righteousness and justice": the dialectic of God's hiddenness and revelation (Sinai vs Golgotha)?
+- [ ] Hebrews 1:6 Quoting this psalm, "all the angels of God will worship him" refers to Christ: How does Hebrews use "all the gods to worship him" to prove that Christ is superior to angels?
+- [ ] "Love God and hate sin" (97:10) and "love sinners" (Matthew 5:44): What is the difference between the objects of love and hate?
+- [ ] The image of "sown": Why is light "sown"? How does the light of the righteous grow?

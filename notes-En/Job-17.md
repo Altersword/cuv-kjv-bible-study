@@ -1,0 +1,42 @@
+# Job 17 · Intensive Reading Notes (Job’s Despair and Hope—The righteous must keep the way they walk, and those with clean hands must strengthen from strength to strength)
+- Date: 2026-08-02
+- Method: Intensive reading (KJV + Union Version + Vernacular)
+- Progress: 449 / 1188 (Job 17)
+
+## Paragraph structure
+1. 17:1-2 Life is exhausted and surrounded by mockers: "My breath is corrupt, my days are extinct, the graves are ready for me"; "Are there not mockers with me? and doth not mine eye continue on their provocation?"
+2. 17:3-5 Seek God as mediator against flattery friends: "Lay down now, put me in a surety with thee; who is he that will strike hands with me?"; because God has made their hearts unclear; "He that speaketh flattery to his friends, even the eyes of his children shall fail."
+3. 17:6-9 The righteous also shall hold on his way, and he that hath clean hands shall be stronger and stronger."
+4. 17:10-12 Despair of friends and days: "I cannot find one wise man among you"; "My days are past, my purposes are broken off, even the thoughts of my heart"; "They change the night into day: the light is short because of darkness."
+5. 17:13-16 The hope of the night in the underworld asks: "If I wait, the grave is mine house: I have made my bed in the darkness"; "I have said to corruption, Thou art my father: to the worm, Thou art my mother, and my sister"; "And where is now my hope? as for my hope, who shall see it?"; "They shall go down to the bars of the pit, when our rest together is in the dust."
+
+## Key scripture comparison
+- 17:1 "My breath is corrupt, my days are extinct, the graves are ready for me." (Job thinks he has reached the end, and the graves are waiting as promised).
+- 17:3 "Lay down now, put me in a surety with thee; who is he that will strike hands with me?" ——"May the Lord give me a pledge and be my surety. Who besides you is willing to high-five me?"
+- 17:6 "He hath made me also a byword of the people; and aforetime I was as a tabret." ——"He hath made me also a byword of the people; and aforetime I was as a tabret."
+- 17:7 "Mine eye also is dim by reason of sorrow, and all my members are as a shadow."
+- 17:9 "The righteous also shall hold on his way, and he that hath clean hands shall be stronger and stronger." ——"The righteous also shall hold on his way, and he that hath clean hands shall be stronger and stronger."
+- 17:15 "And where is now my hope? as for my hope, who shall see it?" - "So, where is my hope? Who can see the hope I have?"
+- 17:16 "They shall go down to the bars of the pit, when our rest together is in the dust."
+
+## Core understanding (in vernacular)
+- **Ask God for guarantee, high-five and make a covenant (17:3)**: Job said to God: Please give me the certificate and be my guarantor. Who else is willing to high-five and make a covenant with me besides you? None of his friends recognized him, so he could only regard God as his only guarantor. 🎯 This is the prototype of the theme of "mediator" - the New Testament says that "there is one mediator between God and men, the man Christ Jesus" (1 Tim. 2:5); Jesus Christ is the one who is God's guarantor for us. ⚠️ The literal translation of "Besides you" is "Who else but you", it does not mean "No one else is willing to do it except you", but it means that only God can guarantee; no friendship in the world can be relied on.
+- **The righteous must keep the way he walks, and he who has clean hands will grow stronger from strength to strength (17:9)**: Even if there is darkness, death, and shame ahead, Job still declares: The righteous will go his own way, and those with clean hands will become stronger and stronger. This is the core will of the entire chapter and even the entire volume - in the despair of seeing no hope, perseverance itself is victory. 🎯 This echoes "Be patient, like a farmer" (James 5:7-8), and also echoes Christ himself who "for the joy that was set before him endured the cross, despising the shame" (Hebrews 12:2). ⚠️ This is not the causal theory of "suffering will lead to good luck", but that perseverance itself brings about the growth of strength.
+- **The soul is consumed, the days are exhausted (17:1)**: Job said that his breath is corrupted, his days are over, and the grave has been prepared for him. He saw himself as a man with one foot in the underworld. 🌍 KJV "my breath is corrupt" literally translates as "my breath is corrupt", and the English idiom "at death's door" has the same origin as this; the Union Version's "spiritual consumption" emphasizes that the inside is also exhausted.
+- **The laughing stock of the people, with spit in their faces (17:6-7)**: God made him the laughing stock of the people, like a beaten castanet; his eyes were dim with sorrow, and his body was like a shadow. 🌍 KJV "aforetime I was as a tabret" literally translates as "aforetime I was as a castanet", and the Chinese version "aforetime I was as a tabret", both of which refer to being despised in public; this is a type of Christ's humiliation - "people spit in his face" (Mark 14:65).
+- **Can't find a wise man (17:10)**: Job said to his friends: Come back and argue, I can't find a wise man among you. He rejected all the arguments of the three friends. ⚠️ This is not pride, but honesty: those dogmas that "suffering must be due to sin" cannot be established in him.
+- **My days have passed, and my plans are gone (17:11)**: My days have passed, and my plans and desires are gone. Job retreated from "there is still something to do in life" to "all that is left is to wait for death." 🎯 This foreshadows the New Testament's description of "life in the world is like a mist, which appears for a short time and then disappears" (James 4:14).
+- **Take Hades as your house, call corruption your father, and call worms your mother (17:13-14)**: Job said: If I hope that Hades will be my home and make my bed in the darkness, I will say to corruption "You are my father" and to the worms "You are my mother and sister" - he identifies himself with death in the heaviest verse. 🌍 This was written earlier than any literature about the despair of "death becoming a close relative"; but Job knew clearly that this was a "what if", a destination he did not dare and did not want to truly settle for.
+- **Where is my hope? Who can see it (17:15-16)**: Job even nailed his "hope" behind the bars of Hades, so that no one can see it. This is the lowest point in the entire chapter. ⚠️ Note: Job asked "who can see", not "without hope"; he still placed his hope in the invisible place that only God can see.
+## Literary Response
+- The inscription at the entrance of Dante's "Divine Comedy: Inferno" "He who enters this gate gives up all hope" echoes the hope in 17:16 of being locked into the door of Hades - but Job did not give up in the end.
+- Shakespeare's "Hamlet" "to die, to sleep" (to die is sleep) and 17:13 "if I lie down in darkness" are transliterations of the same motif.
+- Satan's desperate soliloquy in Milton's "Paradise Lost" is the same as Job's "If I say to corruption: Thou art my father." Both remain unwilling to question "higher arrangements" in the deepest depths of despair.
+- Psalm 88:9, "My eyes are withered from distress," belongs to the same tradition of lamentations as Psalm 17:7, "Dimness of Eyes." Psalm 88 is the closest to Job's despair in the entire book of Psalms.
+- The theme of "still hope in despair" in Eliot's "The Waste Land" is the echo of 17:9 in modern literature.
+
+## Problem record
+- [ ] What is the legal meaning of "asking for God's surety" in 17:3 in the Old Testament court/debt context? How is it a continuation and improvement with Christ as the mediator in the New Testament (1 Timothy 2:5)?
+- [ ] 17:5 "Whoever accuses his friends and treats them as prey will lose the sight of his children" - Who is being judged here? Is it Job who cursed his flattering friends, or quoted a proverb? What is the difference between the Union Version and the KJV translation?
+- [ ] 17:12 "They make night their day, saying: The light is near the darkness" - Who does "they" refer to? Is it a satire on his friends who confuse right and wrong, or is it a description of Job's own situation?
+- [ ] Is "If I hope that Hades will be my house" in 17:13-16 an ironic assumption or a real wish? How do "Hope will go down to the bars of Hades" and "I know that my Redeemer lives" in 19:25 connect the parabola of Job's hope?

@@ -1,0 +1,35 @@
+# Psalm 58 · Selected Topic Notes · David’s Golden Psalm—Is there a God of judgment on earth?
+- Date: 2026-08-05
+- Method: Topic selection (KJV + Union Version + Vernacular)
+- Progress: 532 / 1188 (Psalm 58)
+
+## Paragraph structure
+1. **The Judge who accuses injustice (58:1–2)**——“Do ye indeed speak righteousness, O congregation? do ye judge uprightly, O ye sons of men?”
+2. **The nature of the wicked (58:3–5)** - "The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies" (The wicked are estranged from God as soon as they are born, and as soon as they leave the mother's womb, they go astray and tell lies); their poison is like the poison of snakes, and they are like deaf snakes that have blocked their ears. They do not listen to the sound of magicians, even if they use the most powerful incantations.
+3. **Curse Prayer (58:6–9)** - "Break their teeth, O God, in their mouth" (O God, please break the teeth in their mouth); may they be destroyed like rushing water; may the arrows be cut off; may they be digested like snails, like the womb of a woman falling from the sun; may the thorns burn the fire, and the pot is not yet hot, but he will blow it away with a whirlwind.
+4. **The joy of the righteous and the declaration of righteousness (58:10–11)** - "The righteous shall rejoice when he seeth the vengeance" (The righteous shall rejoice when he sees the retribution of his enemies), and shall wash his feet in the blood of the wicked; therefore people will say: "Verily there is a reward for the righteous: verily he is a God that judgeth in the "Earth" (the righteous are indeed rewarded with good things, and there is a God who judges on earth).
+
+## Key scripture comparison
+- 58:1–2 Do ye indeed speak righteousness, O congregation? do ye judge uprightly, O ye sons of men? Yea, in heart ye work wickedness; ye weigh the violence of your hands in the earth.
+- 58:3–4 The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies. Their poison is like the poison of a serpent: they are like the deaf adder that stoppeth her ear. Their poison is like the poison of snakes, and they are like deaf jackals that have blocked their ears.
+- 58:6 Break their teeth, O God, in their mouth: break out the great teeth of the young lions, O LORD.
+- 58:10–11 The righteous shall rejoice when he seeth the vengeance: he shall wash his feet in the blood of the wicked. So that a man shall say, Verily there is a reward for the righteous: verily he is a God that judgeth in the earth. Therefore, people will say: Surely there is a good reward for the righteous, and there is a God who judges on earth!
+
+## Core understanding (in vernacular)
+- **Indictment of the Unjust Judge (58:1–2)**: The opening chapter questions those in power: You "speak righteousness in silence" (speak righteousness can also be read as "do you really speak righteousness") - you say righteousness, but in fact "do evil in your heart and weigh out violence" ("weigh out" is like a businessman weighing: operating rape as a trade). 🎯 This is an indictment of judicial corruption: when the judge himself is unfair, the weak have nowhere to redress their grievances. Link back to Psalm 82 God judges unjust judges (Psalm 82:2 You judge unjustly).
+- **The nature of the wicked (58:3–5)**: "The wicked are estranged from the womb" - back chain [[1509. Create in me a pure heart]] (Psalm 51:5 Born in iniquity): The wicked are alienated from God from their mother's womb and lie by nature. 🌍 "deaf adder" (deaf adder): a legendary poisonous snake that blocks its ears and cannot listen to the sorcerers' spells - the wicked are stubborn and refuse to listen to advice (reflecting on Proverbs 29:1, they still stiffen their necks after being punished many times). 🎯 This is the ultimate picture of "refuse to be taught": even the "spell" of wisdom is ineffective.
+- **Reading of the Curse Psalm (58:6–9)**: "Break their teeth, O God" (Break their teeth, O God) - one of the most intense curse psalms: Break the teeth (remove the ability to bite), dissolve like water, digest like a snail, like a pre-term fetus. ⚠️ The most important reading: ① This is "seeking justice" rather than private venting of anger - the target is a regime that "makes a living out of violence"; ② Leave judgment completely to God (Romans 12:19, vengeance is mine); ③ "Teeth" corresponds to "tongue" (58:4 poisonous breath): remove their ability to hurt. 🎯 Christian reading: Understand this type of prayer as "May justice be revealed and sin cease", and remember that Christ prayed for forgiveness for his enemies on the cross (Luke 23:34) - the two pictures coexist in the Bible.
+- **"Wash your feet in the blood of the wicked" (58:10)**: One of the most striking sentences in the entire Bible. 🌍 This is the image of victory on the ancient battlefield (the enemy falls, the victor steps over); the poet uses it to express "the complete victory of righteousness". ⚠️ Do not read it literally as vendetta; its theological core is in 58:11: "Surely there will be good rewards for the righteous, and indeed there is a God who judges on earth." The focus is on the assurance of righteousness, not the pleasure of revenge.
+- **"There is a God who judges on earth" (58:11)**:⭐ The whole poem's point: Unrighteousness (corruption of judges) in the world does not mean there is no justice - there is a God who judges on earth. 🎯 Back to Genesis 18:25 Will not the Lord who judges all the earth do justice? Psalm 9 He will judge the world in righteousness. Above the unjust court, there is the throne of righteousness; this is the last hope for the oppressed.
+
+## Literary Response
+- "Deaf adder that stoppeth her ear" is a famous symbol of stubbornness in the biblical bestiary. It has entered English literature to mean "a deaf person".
+- "Break their teeth, O God" is the ultimate expression of curse poetry and has become the literary prototype of "praying for the elimination of evil forces" (such as Milton's curse on Satan in "Paradise Lost").
+- "As a snail which melteth" (like a snail digesting) is a rare animal image in poetry. It is a "fleeting" metaphor along with "like morning dew" and "like smoke that disappears".
+- "Verily he is a God that judgeth in the earth" has become the motto of "God's justice will come to the earth" and has been quoted by righteous theology throughout the ages.
+
+## Problem record
+- [ ] The ethical boundaries of cursed psalms: Can Christians pray according to Psalm 58? How do "seeking justice" and "loving enemies" (Matthew 5:44) coexist?
+- [ ] "Deaf asshole" and "stubborn" (Exodus 7 Pharaoh): What is the relationship between God allowing man to be stubborn and man being unwilling to be taught?
+- [ ] The literature and theology of "washing feet in the blood of the wicked": How to avoid a literal bloody misreading?
+- [ ] Echoes of Psalm 58 and Psalm 82 (God’s Judgment of the Judge): How does the Psalm deal with the theme of “unjust government”?

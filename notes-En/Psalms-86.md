@@ -1,0 +1,37 @@
+# Psalm 86 · Topic Selected Notes · David’s Prayer—Lord, you are good and willing to forgive.
+- Date: 2026-08-05
+- Method: Topic selection (KJV + Union Version + Vernacular)
+- Progress: 560 / 1188 (Psalm 86)
+
+## Paragraph structure
+1. **Pray to hear (86:1–5)**——“Bow down thine ear, O LORD, hear me: for I am poor and needy” (O Lord, please listen to me, for I am needy); “Preserve my soul; for I am holy: O thou my God, save thy servant that trusteth in thee" (Please save my life, for I am a pious man; please save this servant who relies on you); "For thou, Lord, art good, and ready to forgive; and plenteous in mercy unto all them that call upon thee" (Lord, you are good, you are ready to forgive, and you are abundant in mercy to all who call upon you).
+2. **Pleas and Praises (86:6–10)** - "In the day of my trouble I will call upon thee: for thou wilt answer me" (I will call upon you in the day of trouble, because you will answer me); "Among the gods there is none like unto thee, O Lord; neither are there any works like unto you, O Lord; "All nations whom thou hast made" "For thou art great, and doest wondrous things: thou art God alone."
+3. **Teach me thy way, O LORD; I will walk in thy truth: unite my heart to fear thy name" hell" (for great is your love toward me, and you saved my soul from the deepest hell).
+4. **Seek salvation (86:14–17)**——“O God, the proud are risen against me, and the assemblies of violent men have sought after my soul; and have not set thee before them” (But thou, O Lord, art a God full of compassion, and gracious, long suffering, and plenteous in mercy and "O turn unto me, and have mercy upon me; give thy strength unto thy servant, and save the son of thine handmaid"; "Shew me a token for good; that they which hate me may see it, and be "Ashamed" (please show me the evidence of your kindness to me, so that those who hate me will be ashamed when they see it).
+## Key scripture comparison
+- 86:5 For thou, Lord, art good, and ready to forgive; and plenteous in mercy unto all them that call upon thee.
+- 86:11 Teach me thy way, O LORD; I will walk in thy truth: unite my heart to fear thy name.
+- 86:15 But thou, O Lord, art a God full of compassion, and gracious, long suffering, and plenteous in mercy and truth.
+
+## Core understanding (in vernacular)
+- **"Bow down thine ear, O LORD" (86:1)**: "Bow down thine ear, O LORD" - God "bow down" (bow down) to listen to the poor: a condescending gesture. 🎯 Back to link Psalm 40:1 He hears my cry, Psalm 116:1 He hears my voice; the basis for praying: "I am poor and needy" - poverty and poverty are not a shame, but a qualification to call (Back to link Matthew 5:3 Blessed are the poor in spirit).
+- **"Because I am a godly man" (86:2)**: "Preserve my soul; for I am holy" - the Chinese Union Version is "a godly man", and the KJV is holy (set apart/holy/godly). ⚠️ This is not self-righteousness, but the basis for supplication: David's relationship with God ("trust in your servant", trusteth in thee). 🎯Reply to Nehemiah 13:14 Please remember me for what I have done; spiritual "qualifications" are relationships, not merit.
+- **"You are good, ready to forgive" (86:5)**: Declaration of God's attributes: good + ready to forgive + plenteous in mercy. 🎯 Back to link Psalm 103:8, merciful and gracious, slow to anger, Joel 2:13; this verse is the "theological anchor" of the entire article: the basis for prayer is God's nature, not human performance.
+- **"Among the gods there is none like unto thee" (86:8)**: "Among the gods there is none like unto thee" - the declaration of oneness. 🎯Return to Exodus 15:11 Who among the gods is like you? Psalm 89:6; All nations worship (v9): "All nations whom thou hast made shall come and worship"——🌍 The vision of world mission: All nations come to worship the Lord. 🎯 Back to link Genesis 12:3 All nations will be blessed through you, Isaiah 2:2 All nations will flow to this mountain, Revelation 7:9 All nations and tribes will stand before the throne. ⭐ Hidden in David’s prayer is the universality of the gospel.
+- **"Please make me wholeheartedly fear your name" (86:11)**: "Teach me thy way, O LORD; I will walk in thy truth: unite my heart to fear thy name"——⭐ "unite my heart" (make the heart single/unity): Ask God to unite the divided heart into one. 🎯 Back to link James 1:8 Let not the double-minded seek to receive anything from the Lord. Psalm 119:10 With all my heart I seek you; my heart is torn by petitions, desires, and fears. Ask God to make it "single-minded." ⚠️ Fear (v11) and calling (v5) go hand in hand: fearing God and relying on God are not inconsistent.
+- **"You have delivered my soul from the lowest hell" (86:13)**: "thou hast delivered my soul from the lowest hell" - saved from the deepest hell (death): the basis for gratitude. 🎯 Back to link Psalm 30:3 You have raised my soul up from Hades, Psalm 16:10 and have not left my soul in Hades; David’s experience foreshadows the resurrection of Christ (quoted in Acts 2:27).
+- **"They will not set you in their eyes" (86:14)**: Characteristics of the enemy: "have not set thee before them" - do not put God in front of them. 🌍 Back to link Psalm 10:4 The wicked say with pride that the Lord will not hold him accountable. Romans 1:28 Willfully do not know God; the root of pride is lack of God in the eyes.
+- **"You are a merciful and gracious God" (86:15)**:⭐ Directly quoted from 34:6. Moses heard God declare his name on Mount Horeb: "full of compassion, and gracious, long suffering, and plenteous in mercy and truth" - the core of the Old Testament, "God's self-revelation". 🎯 Back to link Psalm 103:8, Joel 2:13, Jonah 4:2; David used the revelation received by Moses as the basis for prayer: God’s name = mercy, grace, slow to anger. ⚠️ This is the most condensed answer to "Who is God" in the Old Testament.
+- **"Show me a token for good" (86:17)**: "Shew me a token for good" - Ask for a "token": Let those who hate him be ashamed to see God helping him. 🎯 Link back to Exodus 3:12 I give you a proof, Judges 6:17 Give me a proof; the need for spiritual confirmation is legitimate: Ask God to make His help "visible." Ending: "Because the Lord has helped me and comforted me" (hast holpen me, and comforted me): Help + comfort are God's dual responses.
+
+## Literary Response
+- "Bow down thine ear, O LORD" is a classic appeal for "listen condescendingly" and is still used in hymns and prayer literature.
+- "Among the gods there is none like unto thee" (among the gods there is none like unto thee) is the praise of "one God" (echoed in Exodus 15:11), which became the declaration of missionary literature.
+- "Unite my heart to fear thy name" is a classic prayer of "unity of heart", commonly used in Puritan spiritual practice.
+- "Thou art God alone" (only you are God) is a line from "Only Jehovah" theology, cited in apologetics and missions.
+
+## Problem record
+- [ ] The self-declaration of "for I am a devout man" (86:2) and the "prayer of the tax collector" (Luke 18:13): the boundary between relational qualifications vs. meritorious qualifications?
+- [ ] "All nations will come to worship you" (86:9) View of world missions in the Old Testament: How to move from Zion-centered theory to the gospel of all nations?
+- [ ] The psychological meaning of "unite my heart": the anatomy and cure of double-mindedness?
+- [ ] 86:15 Quote from Exodus 34:6: How did Moses’ revelation become the basis for David’s prayer?

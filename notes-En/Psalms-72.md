@@ -1,0 +1,39 @@
+# Psalm 72 · Topic Selected Notes · Solomon’s Prayer—His name shall endure forever, and all the nations shall call him blessed (Psalm 2, End)
+- Date: 2026-08-05
+- Method: Topic selection (KJV + Union Version + Vernacular)
+- Progress: 546 / 1188 (Psalm 72)
+
+## Paragraph structure
+1. **Give the king thy judgments, O God, and thy righteousness unto the king's son" (Give the king thy judgments, O God, and thy righteousness unto the king's son); He shall judge the poor of the people, he shall save the children of the needy, and shall break in pieces the oppressor" (He will avenge the poor among the people, save the needy, and crush the oppressor); The sun remains and the moon remains, and people will fear you to all generations; "He will come down like rain upon the mown grass" (He will come down like rain upon the mown grass); in his days the righteous will prosper, and there will be great peace.
+2. **Kingdom shall extend to all nations (72:8–11)** - "He shall have dominion also from sea to sea, and from the river unto the ends of the earth" (He shall have dominion also from sea to sea, and from the river unto the ends of the earth); all kings shall fall down before him: "all nations shall serve him" (all kings shall bow down to him, and all nations shall serve him).
+3. **The King who has mercy on the poor (72:12–17)** - "For he shall deliver the needy when he crieth; the poor also, and him that hath no helper" (For he shall deliver the needy when he crieth; the poor also, and him that hath no helper" (For he shall have mercy on the poor and needy; "He shall redeem their soul from deceit and violence: and precious shall their blood be in his "His name shall endure for ever... and men shall be blessed in him: all nations shall call him blessed" (His name shall endure for ever... and men shall call him blessed).
+4. **Ending Psalm (72:18–20)**——“Blessed be the LORD God, the God of Israel, who only doeth wondrous things” (Blessed be the LORD God of Israel, who works wonders); and his glorious name shall be praised forever, “let the whole earth be filled with his glory; Amen, and Amen" (May the whole earth be filled with His glory. Amen, Amen!); the prayer of David, son of Jesse, ends.
+
+## Key scripture comparison
+- 72:1–2 Give the king thy judgments, O God, and thy righteousness unto the king's son. He shall judge thy people with righteousness, and thy poor with judgment. He will judge your people with righteousness, and your poor with justice.
+- 72:4 He shall judge the poor of the people, he shall save the children of the needy, and shall break in pieces the oppressor.
+- 72:8 He shall have dominion also from sea to sea, and from the river unto the ends of the earth.
+- 72:14 He shall redeem their soul from deceit and violence: and precious shall their blood be in his sight.
+- 72:17 His name shall endure for ever: his name shall be continued as long as the sun: and men shall be blessed in him: all nations shall call him blessed. People will be blessed through him, and all nations will call him blessed.
+- 72:18–19 Blessed be the LORD God, the God of Israel, who only doeth wondrous things. And blessed be his glorious name for ever: and let the whole earth be filled with his glory; Amen, and Amen. May his glory fill the earth. Amen, amen!
+
+## Core understanding (in vernacular)
+- **The ideal of a righteous king (72:1–4)**: Solomon seeks justice for the king (himself or his son): authority to judge, righteous judgment, and justice for the needy. ⭐Ideal picture of a king who judges righteously, saves the needy, and crushes the oppressor. 🌍 This is the ancient Near Eastern "ideal king" literature (such as the teachings of Egyptian kings), but the Bible ties it to "God's justice": the king does not act on his own will, but "does justice for God." Back to 2 Samuel 23:3 He who governs his people with righteousness will be like the morning light.
+- **"Like rain falling on mown grass" (72:6)**: The king's reign is like the timely rain that nourishes the mown grass (new grass grows after the grass is mowed): a gentle, nourishing, renewing reign. 🎯Reply to link 42 A servant-like king; the rule of righteousness is not oppression, but nourishment. The rain of righteousness brings "great peace" to the people (v7).
+- **"from sea to sea" (72:8)**: The boundary of the universal kingship: from sea to sea, from the great river (Euphrates) to the ends of the earth - the expansion of the Promised Land (Exodus 23:31 from the Red Sea to the Sea of ​​Philistia) to the "ends of the earth". 🌍 Back to the link Genesis 15:18 The promised boundaries, Zechariah 9:10 His authority will rule from sea to sea; the New Covenant is fulfilled with the universal kingdom of Christ (Matthew 28:18 all authority in heaven and on earth).
+- **"Kings bow down and all nations serve" (72:11)**: Kings pay tribute and all nations serve: Tarshish (Spain), the islands, Sheba, Seba (Arabia) - the farthest reaches of the ancient world come to worship. 🎯 Link back to Psalm 68:31 Cush in Egypt comes to Egypt, Psalm 2:8 The nations are an inheritance; this is the Old Testament vision of Messiah’s universal kingdom.
+- **King of the Needy (72:12–14)**: The touchstone of kingship: He rescues the poor when they cry; redeems from oppression and violence; "their blood is precious in his sight." ⭐ Contrary to worldly power: true kingship prides itself on protecting the weak. Back to link Isaiah 11:4 Judge the poor with righteousness; Matthew 11:5 The poor have the gospel preached to them. The king's attitude towards the weak tests the authenticity of the king's power.
+- **"All nations shall call him blessed" (72:17)**: "men shall be blessed in him: all nations shall call him blessed" - a direct echo of Genesis 12:3 All nations shall be blessed through him (Abraham): the Messiah King fulfills the Abrahamic covenant. 🎯 Back to link Gal 3:8 Since the Bible foresees that God will justify the Gentiles by faith, Christ is the one in whom "all nations will be blessed."
+- **"Amen, Amen" and the end of Volume 2 (72:18–20)**: The closing psalm has the same sentence pattern as Psalm 41:13 (Volume 1): Bless the Lord, the whole earth is filled with glory, Amen, Amen. 🌍 This is the closing psalm of **Psalm 2 (42–72)** (back chain [[1478. From everlasting to everlasting, Amen Amen]]); v20 "The prayer of David son of Jesse is completed" marks the end of David's Psalm (3–72). 🎯 Each of the five books of Psalms ends with "Amen/Praise" (41:13; 72:18-19; 89:52; 106:48), forming a "five-volume mini-Bible" structure.
+
+## Literary Response
+- "From sea to sea, and from the river unto the ends of the earth" (from this sea to that sea) has become a classic expression of "universal country", and the Canadian national anthem ("From sea to sea") is taken from this sentence.
+- "Precious shall their blood be in his sight" (their blood is precious in his sight) has become the biblical basis for "the sanctity of life" and is often cited in discussions on human rights and bioethics.
+- "men shall be blessed in him" is inherited from Genesis 12:3 and has become a key verse in the theology of "blessing of nations".
+- "Amen, and Amen" and Psalms 41:13, 89:52, and 106:48 form the tradition of closing psalms in each book of Psalms.
+
+## Problem record
+- [ ] "King" and "King's Son" in 72:1-2: Is it Solomon, the ideal king, or the Messiah? What is the level of typology?
+- [ ] The boundary of "from the river to the ends of the earth": the literal boundary of the promised land, or the symbolic universal kingdom? How does it relate to Zechariah 9:10 and Matthew 28?
+- [ ] "Their blood is precious in his sight" and modern bioethics (abortion, capital punishment, war): What is the correct application boundary of this scripture?
+- [ ] The structure of the five books of Psalms: How does the closing psalm (41/72/89/106) mark the boundaries of the books? Is the correspondence with the Pentateuch deliberate?
